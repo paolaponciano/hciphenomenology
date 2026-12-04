@@ -1,0 +1,1435 @@
+%0 Journal Article
+%T A Scoping Review of Informed Consent Practices in Human–Computer Interaction Research
+%V 32
+%@ 1073-0516
+%U https://doi.org/10.1145/3721284
+%R 10.1145/3721284
+%X Obtaining informed consent is a fundamental ethical requirement in research involving human subjects, designed to ensure autonomy, respect, and the protection of participants. However, new technologies and research methodologies in Human–Computer Interaction (HCI) present unique challenges in maintaining ethical standards and require a deeper understanding of how consent practices are implemented. This scoping review provides a detailed examination of the frameworks, methodologies, and practices for obtaining informed consent in HCI. We present recognized universal principles while also discussing the ethical guidelines, and legal frameworks that underpin consent processes. Furthermore, we analyze the practices of disclosure, screening, consenting, and confirmation to assess how researchers ensure voluntary participation. The review addresses key criticisms and challenges identified in the literature, suggesting improvements and exploring alternative approaches. By offering comprehensive insights into the complexities of informed consent, we underscore the ongoing need for ethical awareness and continuous refinement of ethical conduct in HCI.
+%N 4
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Valentin Schwind
+%A Netsanet Zelalem Tadesse
+%A Estefania Silva da Cunha
+%A Yeganeh Hamidi
+%A Soltan Sanjar Sultani
+%A Jessica Sehrt
+%D 2025
+%P Article 35
+%K Ethical research, informed consent, consent process, consent forms, literature review
+
+%0 Journal Article
+%T Mediating Human–Nature Relations through Technology: A Scoping Review of Post-Anthropocentric Artifacts and Their Design Strategies
+%V 32
+%@ 1073-0516
+%U https://doi.org/10.1145/3743674
+%R 10.1145/3743674
+%X The threatening environmental problems of our time challenge the notion that humans are separate from and dominant over nature. As a result, many studies in Human–Computer Interaction (HCI) address alternatives to human-centered design and explore post-anthropocentric approaches that decenter humans and consider nature in technology design. The question, however, is how to design post-anthropocentric technology that engages humans and nature. Based on the PRISMA-ScR guidelines, we conducted a scoping review and analyzed 53 papers, from which we extracted 114 post-anthropocentric artifacts that enable human–nature engagement. We identified seven design strategies, such as recognizing, exploring, and empowering that can guide the future design of post-anthropocentric artifacts. Most of the artifacts included support human agency, fewer support nature’s agency, or advocate for nature to achieve an equitable human–nature relation. We identified opportunities for the field, such as empowering nature and further exploring the implications of post-anthropocentric design for addressing environmental problems.
+%N 5
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Madlen Kneile
+%A Judith Dörrenbächer
+%A Marc Hassenzahl
+%A Matthias Laschke
+%D 2025
+%P Article 51
+%K scoping review, post-anthropocentric approaches, more-than human, design, artifacts, nature, entities of nature, human-nature relations, nature relatedness, the Anthropocene, climate change, sustainability
+
+%0 Journal Article
+%T Change and Be Changed: Looking Back at 10 Years of the Soma Design Research Program
+%V 33
+%@ 1073-0516
+%U https://doi.org/10.1145/3793670
+%R 10.1145/3793670
+%X Soma design research at KTH in Stockholm, Sweden, originated over 10 years ago as an interaction design research approach based on somaesthetic and feminist philosophy. Soma design is a first-person approach to designing full-body interaction with the aim of deepening somaesthetic appreciation. Here, we analyze its development as a design research program, drawing on practical design examples as well as conceptual developments. Key insights for readers interested in soma design research and similar approaches concern: learning and appropriation as individual and meliorative processes; design representations including somatic and sympoietic materials and tools; and the scope of soma design research from a first-person perspective towards the intersubjective and the systemic. A more general contribution, potentially relevant for all readers interested in programmatic design research, is an approach to assessing a program in terms of its generativity, transferability, and scope relative to an aesthetic worldview that the program both enacts and refines through intentional design work, tracing how both program and worldview drift over time.
+%N 2
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Kristina Höök
+%A Jonas Löwgren
+%A Anna Ståhl
+%D 2026
+%P Article 23
+%K soma design, design program
+
+%0 Journal Article
+%T Who Should Act? Distancing and Vulnerability in Technology Practitioners' Accounts of Ethical Responsibility
+%V 8
+%U https://doi.org/10.1145/3637434
+%R 10.1145/3637434
+%X Attending to emotion can shed light on why recognizing an ethical issue and taking responsibility for it can be so demanding. To examine emotions related to taking or not taking responsibility for ethical action, we conducted a semi-structured interview study with 23 individuals working in interaction design and developing AI systems in Scandinavian countries. Through a thematic analysis of how participants attribute ethical responsibility, we identify three ethical stances, that is, discursive approaches to answering the question 'who should act': an individualised I-stance ("the responsibility is mine"), a collective we-stance ("the responsibility is ours"), and a distanced they-stance ("the responsibility is someone else's"). Further, we introduce the concepts of distancing and vulnerability to analyze the emotion work that these three ethical stances place on technology practitioners in situations of low- and high-scale technology development, where they have more or less control over the outcomes of their work. We show how the we- and they-stances let technology practitioners distance themselves from the results of their activity, while the I-stance makes them more vulnerable to emotional and material risks. By illustrating the emotional dimensions involved in recognizing ethical issues and embracing responsibility, our study contributes to the field of Ethics in Practice. We argue that emotions play a pivotal role in technology practitioners' decision-making process, influencing their choices to either take action or refrain from doing so.
+%N CSCW1
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Kristina Popova
+%A Clàudia Figueras
+%A Kristina Höök
+%A Airi Lampinen
+%D 2024
+%P Article 157
+%K distancing, emotion, ethical stance, ethics, ethics in practice, responsibility, vulnerability
+
+%0 Journal Article
+%T Human-Computer Co-Regulation: A Review of Biofeedback for Meditative Practice
+%V 10
+%U https://doi.org/10.1145/3831659
+%R 10.1145/3831659
+%X Biofeedback has been proposed to support meditation and mindfulness practices through wearables, mobile applications, VR/AR systems for decades, and other interactive devices. However, evidence of its effectiveness remains mixed and fragmented across existing research in psychophysiology and Human-Computer Interaction (HCI). This work analyzes 39 studies published between 2015 and 2025 on real-time, user-facing biofeedback for contemplative practice. We first outline a taxonomy of biofeedback interfaces based on sensing modality, feedback channel, interaction context and temporal feedback characteristics, then we synthesize the existing study results on modality-practice fit, showing that the performance of each biofeedback sensing modality in meditative practice is closely related to the meditation practice type: Respiration and heart rate variability (HRV) are the most suitable modalities for paced breathing and stress recovery, and EEG is more appropriate for attention-oriented and experiential targets. Electrodermal activity (EDA) mainly reflects arousal awareness rather than directly measuring meditation quality. In addition, a review-informed co-regulation framework consisting of within-session physiological regulation, experiential mediation, and transfer support is proposed in this work. Finally, we summarize the main gaps in the existing literature and propose design principles for future systems.
+%N 3
+%J Proc. ACM Interact. Mob. Wearable Ubiquitous Technol.
+%I Association for Computing Machinery
+%A Mengxi Liu
+%A Danyang Peng
+%A Sizhen Bian
+%A Lala Shakti Swarup Ray
+%A Yajun Cheng
+%A Bo Zhou
+%A Siyu Yuan
+%A Kanyu Chen
+%A Kai Kunze
+%A Kouta Minamizawa
+%A Paul Lukowicz
+%D 2026
+%P Article 132
+%K biofeedback, meditation, mindfulness, co-regulation, heart rate variability, neurofeedback, systematic review, physiological computing, wearable computing, interoception, self-regulation, digital wellbeing, contemplative computing, human-computer interaction, ubiquitous computing
+
+%0 Journal Article
+%T Destruction, Catharsis, and Emotional Release in Human-Robot Interaction
+%V 9
+%U https://doi.org/10.1145/3385007
+%R 10.1145/3385007
+%X The intersection between social, technical, and economic factors biases new product development to focus on utilitarian value. However, objects that serve alternative goals, behaviors and emotions have accompanied humankind for millennia. This article speculates about robotic objects for one non-utilitarian behavior and its implications: destruction. Robots and objects for destruction have a shared history of embodiment and heavily rely on their embodiment for interaction. Yet the topic of destruction is not very common in the field of human-robot interaction (HRI). Thus, we (1) present a survey of ethnographic investigations that show modes of HRI related to destruction, and (2) develop speculative concepts of interaction that demonstrate these ideas in HRI. By exemplifying a broad range of speculative uses of destruction in HRI and grounding it in literature, we hope this theoretical and conceptual article will bring a fresh perspective on alternative interactions with robots.
+%N 4
+%J J. Hum.-Robot Interact.
+%I Association for Computing Machinery
+%A Michal Luria
+%A Ophir Sheriff
+%A Marian Boo
+%A Jodi Forlizzi
+%A Amit Zoran
+%D 2020
+%P Article 22
+%K HRI, Interaction design, catharsis, creation, destruction, embodied interaction, human-object interaction, human-robot interaction, material culture, social robots, speculative design
+
+%0 Journal Article
+%T Echoes of the Prior: A Computational Phenomenology of Forgetting
+%V 9
+%U https://doi.org/10.1145/3816072
+%R 10.1145/3816072
+%X Memory is not merely the storage of data; it is the scaffolding of reality. When biological memory fades, the world does not simply turn black; it regresses into an unrecognizable chaos. Echoes of the Prior is an interactive installation that attempts to visualize this subjective phenomenology of forgetting. By inducing controlled synaptic decay within a Feed-Forward 3D Reconstruction model, we create an artistic analogy for the erosion of the brain’s predictive priors. We position the Neural Network not as a tool for engineering, but as a cognitive proxy - a silicon brain whose structural degeneration evokes the disorienting, poetic, and terrifying experience of losing one’s grip on the world. Ultimately, we offer this framework as a catalyst, inviting the wider community to explore the uncharted potential of neuromorphic aesthetics in visualizing the fragility of intelligence. Interactive demo: https://decart-4d.github.io/.
+%N 3
+%J Proc. ACM Comput. Graph. Interact. Tech.
+%I Association for Computing Machinery
+%A Gege Gao
+%A Bernhard Schölkopf
+%A Andreas Geiger
+%D 2026
+%P Article 42
+%K Computational Phenomenology, Glitch Aesthetics, Interactive Installation, 3D Gaussian Splatting, Neuromorphic Art, Real-time Performance System
+
+%0 Journal Article
+%T Entanglement HCI The Next Wave?
+%V 27
+%@ 1073-0516
+%U https://doi.org/10.1145/3364998
+%R 10.1145/3364998
+%X This article argues that our intimate entanglement with digital technologies is challenging the foundations of current HCI research and practice. Our relationships to virtual realities, artificial intelligence, neuro-implants or pervasive, cyberphysical systems generate ontological uncertainties, epistemological diffusion and ethical conundrums that require us to consider evolving the current research paradigm. I look to post-humanism and relational ontologies to sketch what I call Entanglement HCI in response. I review selected theories—Actor-Network Theory, Post-Phenomenology, Object-Oriented Ontology, Agential Realism—and their existing influences on HCI literature. Against this background, I develop Entanglement HCI from the following four perspectives: (a) the performative relationship between humans and technology; (b) the re-framing of knowledge generation processes around phenomena; (c) the tracing of accountabilities, responsibilities and ethical encounters; and (d) the practices of design and mattering that move beyond user-centred design.
+%N 1
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Christopher Frauenberger
+%D 2019
+%P Article 2
+%K Entanglement, new materialism, philosophy, posthumanism
+
+%0 Journal Article
+%T Miremus: A Theory of Mixed Reality Museal Spaces
+%V 19
+%@ 1556-4673
+%U https://doi.org/10.1145/3731762
+%R 10.1145/3731762
+%X Museums create unique spaces filled with wondrous artifacts, witnesses to the history of nature and human civilization. Recent advances in spatial sensing, computing, and immersive displays are enabling numerous new possibilities to extend and interact with these museal spaces. An increasing number of works exploring such mixed realities reflect these developments; typically, their description entails the application of specific immersive technologies to a concrete exhibit. We propose Miremus theory that abstracts and unifies the formation of mixed reality museal spaces. Spatial immersion and the process of cultural heritage communication are coalesced into one concise design space. We start by characterizing the flow of information utilizing a graph consisting of spatio-temporal locations and directed operations carrying information from one location to another. Then, we describe how spatial parts of information that are communicated from these locations can be mixed to form any museal space. The composition of such museal spaces can be distributed as well; tele-immersion concepts integrate seamlessly into the theory. Our exposition is focused on archaeological museums. To this end, the communication of uncertainty, which is inherent to these and similar types of museums, is a direct part of proposed abstractions. The theory ties into and interconnects existing work; we provide a discussion of various aspects of mixed reality museal space, which is structured along functional components such as organization, narration, interaction, and analysis.
+%N 1
+%J J. Comput. Cult. Herit.
+%I Association for Computing Machinery
+%A Stephan Ohl
+%A Martin Wagner
+%D 2026
+%P Article 11
+%K archeology, cultural heritage, museum theory, museum design, museum architecture, virtual museum, extended reality, XR, mixed reality, MR, virtual reality, VR, augmented reality, AR, tele-immersion, tele-collaboration, human-computer interaction, uncertainty visualization
+
+%0 Journal Article
+%T Towards a Contemplative Research Framework for Training Self-Observation in HCI: A Study of Compassion Cultivation
+%V 28
+%@ 1073-0516
+%U https://doi.org/10.1145/3471932
+%R 10.1145/3471932
+%X With the emergence in human–computer interaction (HCI) of researching contemplative practices, authentic descriptions of first-person lived experience informing design are few. Most researchers in HCI are not trained in observing the mind. We draw on learnings from neurophenomenology, inspired by well-established Buddhist techniques for mind-training. We present a self-observation of Tonglen, a Buddhist meditation technique for compassion, conducted over 12 weeks. We found that to keenly observe and document the practice, it is important to go through preparatory stages of stabilising attention and observing the mind. For the practitioner-cum-researcher, the technique should be embedded into a framework training self-observation and developing meta-awareness, supported by documentation of somatic snapshots and reflective journal writing. The first-person method of self-enquiry and account of self-evidence offer insight and directions for refining first-person approaches for future HCI research in body and mind cultivation, and design implications for interactive technologies supporting any practice with a contemplative component.
+%N 6
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Kristina Mah
+%A Lian Loke
+%A Luke Hespanhol
+%D 2021
+%P Article 39
+%K Contemplative design, mind-training, first-person approach, neurophenomenology, self-observation, Buddhism, lived experience, design
+
+%0 Journal Article
+%T Designing Interactions Beyond Conscious Control: A New Model for Wearable Interfaces
+%V 4
+%U https://doi.org/10.1145/3411829
+%R 10.1145/3411829
+%X Recent research in psychology distinguishes levels of consciousness into a tripartite model - conscious, unconscious and metaconscious. HCI technologies largely focus on the conscious pathway for computer-to-human interaction, requiring explicit user attention and action. In contrast, the other two pathways provide opportunities to create new interfaces that can alter emotion, cognition and behavior without demands on attentional resources. These direct interfaces connect to cognitive processes that are in our perception but outside our conscious control. In this work, we feature two sub-categories, namely preconscious and metasomatic within the tripartite model of consciousness. Our goal is to provide a finer categorization of cognitive processes that can better help classify HCI research related to activating non-conscious cognitive pathways. We present the design of two wearable devices, MoveU and Frisson. From lessons learned during the iterative design process and the user studies, we present four design considerations that can be used to aid HCI researchers of future devices that influence the mind. With this work we aim to highlight that awareness of consciousness levels can be a valuable design element that can help to expand the range of computer-to-human interface devices we build.
+%N 3
+%J Proc. ACM Interact. Mob. Wearable Ubiquitous Technol.
+%I Association for Computing Machinery
+%A Abhinandan Jain
+%A Adam Haar Horowitz
+%A Felix Schoeller
+%A Sang-won Leigh
+%A Pattie Maes
+%A Misha Sra
+%D 2020
+%P Article 108
+%K design methods, interaction design, wearable computing
+
+%0 Journal Article
+%T Positive developments but challenges still ahead: a survey study on UX professionals' work practices
+%V 15
+%X This paper describes and gives an overview of User Experience (UX) professionals' work practices---their environment, practices, tools, and challenges. First, we reviewed 32 empirical studies about usability and UX work to identify key issues in usability and UX work practices. For the identified key issues, we collected data from 422 UX professionals surveyed in five different countries using a comprehensive questionnaire with 62 questions. Our results show that UX professionals individually know about usability and UX concepts, methods, and tools. They typically employ between one and five Human Computer Interaction (HCI) theories on average and use one to three different techniques and tools. On the organizational level, UX is involved from early to late stages and is generally well known within all levels of the organization. On the country and community level, UX professionals generally do not report themselves as belonging to a professional community, despite the fact that the survey was administered via channels of the respective communities in the survey countries. Overall, this survey shows that UX professionals have considerable work experience and strong UX expertise self-confidence. This may be considered as indicating a positive development of the UX profession.
+%N 4
+%J J. Usability Studies
+%I Usability Professionals' Association
+%A Yavuz Inal
+%A Torkil Clemmensen
+%A Dorina Rajanen
+%A Netta Iivari
+%A Kerem Rizvanoglu
+%A Ashok Sivaji
+%D 2020
+%P 210–246
+%K UX challenges, UX practices, UX professional, UX tools, UX work environment, usability, user experience
+
+%0 Journal Article
+%T Unpacking Non-Dualistic Design: The Soma Design Case
+%V 28
+%@ 1073-0516
+%U https://doi.org/10.1145/3462448
+%R 10.1145/3462448
+%X We report on a somaesthetic design workshop and the subsequent analytical work aiming to demystify what is entailed in a non-dualistic design stance on embodied interaction and why a first-person engagement is crucial to its unfoldings. However, as we will uncover through a detailed account of our process, these first-person engagements are deeply entangled with second- and third-person perspectives, sometimes even overlapping. The analysis furthermore reveals some strategies for bridging the body-mind divide by attending to our inner universe and dissolving or traversing dichotomies between inside and outside; individual and social; body and technology. By detailing the creative process, we show how soma design becomes a process of designing with and through kinesthetic experience, in turn letting us confront several dualisms that run like fault lines through HCI’s engagement with embodied interaction.
+%N 6
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Kristina Höök
+%A Steve Benford
+%A Paul Tennent
+%A Vasiliki Tsaknaki
+%A Miquel Alfaras
+%A Juan Martinez Avila
+%A Christine Li
+%A Joseph Marshall
+%A Claudia Daudén Roquet
+%A Pedro Sanches
+%A Anna Ståhl
+%A Muhammad Umair
+%A Charles Windlin
+%A Feng Zhou
+%D 2021
+%P Article 40
+%K Soma design, somaesthetics, first person
+
+%0 Journal Article
+%T Young Adults' Experiences with Smartphone Apps for Spiritual Support
+%V 10
+%U https://doi.org/10.1145/3817043
+%R 10.1145/3817043
+%X This paper investigates how religiously unaffiliated young adults experience using smartphone apps to support their spirituality. We present an interview study using collaborative interpretative phenomenological analysis with 10 participants, each of whom discussed a different app. Our findings show how these apps support cognitive and emotional self-regulation, foster a sense of agency, deepen self-reflection, facilitate social connections and more. We found that the apps framed as overtly spiritual (e.g.,&nbsp;Co-Star, Saged) were often experienced more relationally, while those framed as secular (e.g.,&nbsp;Headspace, Balance) were experienced more individualistically. With these insights from spiritual experiences outside traditional religions, we expand an existing framework for sociotechnical spiritual support and offer three design implications: recognizing diverse spiritual definitions, accounting for varying user goals, and ensuring consistency in app worldview and design. This work contributes to ongoing discussions of digitally-mediated spirituality and informs the design of spiritual technologies for young adults outside traditional religious contexts.
+%N 6
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Tim Gorichanaz
+%A Heidi Toivonen
+%D 2026
+%P Article CSCW195
+%K spirituality, smartphone apps, spiritual support, phenomenology
+
+%0 Journal Article
+%T A Balancing Act: Navigating Effort, Sustainability, Explainability, and Disconnection in Personal Informatics Ecologies for Physical Activity
+%V 9
+%U https://doi.org/10.1145/3743733
+%R 10.1145/3743733
+%X Experiential accounts of personal informatics are important as they inform us about users’ lived experiences with tracking technologies. However, these accounts describe experience at a meta-level and are not specifically related to how personal informatics is often composed of a collection of interconnected artefacts—what we call an ecology. To design personal informatics artefacts, we need a thorough understanding of how they are experienced as ecologies in practice. To this end, we interviewed 12 users of these ecologies using an interpretative phenomenological analysis approach. Our results show that users experience these ecologies through four aspects: effort minimising, sustainable tracking, performance explainability, and disconnection. We conceptualised these aspects as an automation experience—where technologies work collectively to minimise user effort while maximising insight. This conceptualisation provides a novel lens for analysis that can inform the design of more integrated and user-centered personal informatics ecologies.
+%N 5
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Ahed Aladwan
+%D 2025
+%P Article MHCI002
+%K Experience, Personal Informatics, Phenomenology, Physical Activity, Information Ecology, Automation, Human-Centred AI
+
+%0 Journal Article
+%T Towards Immersive Mixed Reality Street Play: Understanding Co-located Bodily Play with See-through Head-Mounted Displays in Public Spaces
+%V 9
+%U https://doi.org/10.1145/3757679
+%R 10.1145/3757679
+%X As see-through Mixed Reality Head-Mounted Displays (MRHMDs) proliferate, their usage is gradually shifting from controlled, private settings to spontaneous, public contexts. While location-based augmented reality mobile games such as Pokémon GO have been successful, the embodied interaction afforded by MRHMDs moves play beyond phone-based screen-tapping toward co-located, bodily, movement-based play. In anticipation of widespread MRHMD adoption, major technology companies have teased concept videos envisioning urban streets as vast mixed reality playgrounds-imagine Harry Potter-style wizard duels in city streets-which we term Immersive Mixed Reality Street Play (IMRSP). However, few real-world studies examine such scenarios. Through empirical, in-the-wild studies of our research-through-design game probe, Multiplayer Omnipresent Fighting Arena (MOFA), deployed across diverse public venues, we offer initial insights into the social implications, challenges, opportunities, and design recommendations of IMRSP. The MOFA framework, which includes three gameplay modes-''The Training'', ''The Duel'', and ''The Dragon''-is open-sourced at https://github.com/realitydeslab/mofa.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Botao Amber Hu
+%A Rem RunGu Lin
+%A Yilan Elan Tao
+%A Samuli Laato
+%A Yue Li
+%D 2025
+%P Article CSCW498
+%K awkwardness, bystander inclusion, co-located bodily play, co-located mixed reality, collaborative mixed reality, game design, pervasive games, public spaces, research in the wild, safety concerns, see-through head-mounted display, social acceptance, social augmented reality, spontaneous encounters, urban games
+
+%0 Journal Article
+%T Intercorporeal Biofeedback for Movement Learning
+%V 30
+%@ 1073-0516
+%U https://doi.org/10.1145/3582428
+%R 10.1145/3582428
+%X Technology-supported movement learning has received increased attention in HCI. Previous design research has mostly focused on individual experiences, even though the social and situated context is essential to movement learning practices. Based on the experiences from two design projects in the fitness domain featuring open-ended biofeedback artefacts, we propose Intercorporeal Biofeedback as a strong concept to support the design and use of biofeedback in such practices. We ground the concept in situated movement learning theory, phenomenology of social cognition, and HCI work on biofeedback. We articulate four key characteristics of intercorporeal biofeedback: it provides participants with a shared frame of reference, upon which they engage in fluid meaning allocation and use it to guide attention and action, becoming an interactional resource. Intercorporeal biofeedback can serve to guide future design work for situated, social movement practices.
+%N 3
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Laia Turmo Vidal
+%A Elena Márquez Segura
+%A Annika Waern
+%D 2023
+%P Article 43
+%K Strong concepts, biofeedback, movement learning, movement teaching, augmented feedback, wearables, open-ended design, research through design
+
+%0 Journal Article
+%T Technologically Mediated Experiences of Visitors to the Frederic Chopin Museum: Postphenomenological Perspective on Touchscreens Affordances
+%V 17
+%@ 1556-4673
+%U https://doi.org/10.1145/3631127
+%R 10.1145/3631127
+%X Nowadays, technology plays an important role in supporting museum visits and enhancing overall museum visit experiences. An increasing number of studies have evaluated the potential of digitally mediated cultural heritage experiences. However, there is still a lack of a deeper understanding of how mediation devices influence the museum visit experiences and visitors’ behaviours. This article focuses on the mediating role of digital screens in the museum space, examining visitors’ activity and experience through their encounters with touchscreens at the Frederic Chopin's Museum in Warsaw, Poland. This article presents and makes use of a recent approach in the philosophy of technology, initiated by the American philosopher Don Ihde, called postphenomenology, as well as the theory of affordances. By conducting observations and interviews with museum visitors, the study shows that touchscreens, and digital technologies themselves, are not only functional but also shape the visitor's perception and expectations. This study shows that touchscreens are an embodiment technique and play a role of the touch-substitute for museum visitors.
+%N 1
+%J J. Comput. Cult. Herit.
+%I Association for Computing Machinery
+%A Ewa Drygalska
+%D 2024
+%P Article 14
+%K Museum, visitor experience, interactive screens, affordances, postphenomenology, digital media
+
+%0 Journal Article
+%T Performing Rigor: Reflexivity in HCI/CSCW
+%V 33
+%@ 1073-0516
+%U https://doi.org/10.1145/3831595
+%R 10.1145/3831595
+%X Reflexivity has become a routine expectation in qualitative HCI, often expressed through positionality statements or defensive methodological claims. Yet, these practices risk drifting into procedural forms that foreground researcher identity or procedural compliance rather than the systematic interpretive work through which qualitative insight is produced. We examine how longstanding tensions between interpretive and measurement-oriented approaches to qualitative inquiry are negotiated in contemporary HCI. Drawing on a citation analysis of 919 ACM publications referencing Reliability and Inter-Rater Reliability in Qualitative Research (2019), along with close readings of a CHI/CSCW subsample, we analyze how IRR is invoked as a methodological reference point for articulating qualitative rigor. We identify recurring configurations in which interpretive commitments coexist with expectations around coding, agreement, and validation. We argue that these configurations reflect a recurring tension within methodological discourse in how rigor is articulated and evaluated. In response, we propose generative reflexivity—a stance that centers interpretive humility, traces how understanding was produced, and foregrounds analytic process, rather than relying on identity disclosure or pseudo-quantitative coding practices.
+%N 5
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Nora McDonald
+%A John S. Seberger
+%D 2026
+%P Article 51
+%K Reflexivity, Positionality, HCI, Methodology, Epistemology
+
+%0 Journal Article
+%T Understanding Movement Disorder Specialists’ Workflow for Designing Digital Health Tools
+%V 7
+%U https://doi.org/10.1145/3803795
+%R 10.1145/3803795
+%X Many decision-support tools aim to support clinical decision-making, but clinicians often choose not to use them. One reason is that such tools do not align with the workflows and cognitive processes of clinicians. This challenge is evident in specialties like movement disorders, where diagnostic work is complex, uncertain, and shaped by long-term care. Our research team interviewed movement disorder specialists to understand how they structure diagnostic workflows and reason through complex cases. Our findings show that specialists do not always follow one concrete workflow. Instead, they adapt their activities based on contextual factors—such as diagnostic certainty, resource constraints, administrative needs, and patient/family behavior. Specialists also face a range of challenges—diagnostic, disease-related, logistical, and interpersonal—and draw on their experience to manage them. From these insights, we outline design implications for digital tools that support specialists’ diagnostic workflows by improving how tools represent information, how clinicians interact with tools during diagnostic work, and how tools support collaboration.
+%N 4
+%J ACM Trans. Comput. Healthcare
+%I Association for Computing Machinery
+%A Janet Adaze Ikhile
+%A Vineet Pandey
+%D 2026
+%P Article 90
+%K Movement disorders, Clinical workflow, Clinical decision making, Contextual factors, Human-centered healthcare
+
+%0 Journal Article
+%T Rethinking Technologies for Behavior Change: A View from the Inside of Human Change
+%V 26
+%@ 1073-0516
+%U https://doi.org/10.1145/3318142
+%R 10.1145/3318142
+%X Human-Computer Interaction researchers are increasingly designing technologies aimed at supporting “behavior change.” The model of change, which most of these works embrace, focuses on the idea that change occurs on the behavioral level and that it is externalistic, monistic, mechanistic, fragmented, and episodic. We think that a different take, focusing on the internal aspects of change, may integrate and extend what has been done using this behavioral model. We conducted 20 interviews exploring how individuals live, account for, and manage life changes. Then, we outlined five tentative patterns we identified across different kinds of changes reported by the interviewees, pointing out that change might be internalistic, multiple, intentional, holistic, and continuous. This led us to propose a set of design considerations for the evolution of the current behavior change technologies. Finally, we suggested some preliminary lines of future research, which aim to open the design space of technologies for change.
+%N 4
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Amon Rapp
+%A Maurizio Tirassa
+%A Lia Tirabeni
+%D 2019
+%P Article 22
+%K Behavior change, behavior change technologies, human change, persuasive technologies, phenomenology, technologies for change, third-wave HCI
+
+%0 Journal Article
+%T The Influence of Single Parameter Changes on Subjective Experience and Ordering Performance of Electrotactile Cues
+%V 33
+%@ 1073-0516
+%U https://doi.org/10.1145/3797949
+%R 10.1145/3797949
+%X Electrotactile haptics is a novel form of skin stimulation. It is versatile and allows manipulation of many design parameters, broadening the range of haptic experiences. However, how parameter changes influence qualitative experiences is not well understood. We systematically investigated (n&nbsp;=&nbsp;45) the influence of single parameter changes (e.g., pulse width, frequency), capturing the breadth of experiences elicited. We compared differences between calibration and ordering task performance, first between left and right hands, then between single and both hands simultaneously, all with an open hand and while holding an object, fully exploring the design space. Results showed the wide range of qualitative experience, from concrete to abstract. Calibration should be performed on both hands simultaneously to ensure perception, as participants preferred lower pulse width values for simulation on both hands as compared to each hand alone. The results present the first detailed exploration into the qualitative aspects of electrotactile stimulation across the hands.
+%N 3
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Patrizia Di Campli San Vito
+%A Yosuef Alotaibi
+%A Stephen Brewster
+%D 2026
+%P Article 28
+%K electrotactile, haptic
+
+%0 Journal Article
+%T Inter-Faces as a Medium: From Sur-Faces to Trans-Faces—A Conceptual Framework and Design Cards to Frame Interaction Spaces
+%V 32
+%@ 1073-0516
+%U https://doi.org/10.1145/3737458
+%R 10.1145/3737458
+%X We propose the concept of “transface” that defines interaction as a traversal for both surface-bound and surface-free interfaces. The transface concept considers an “inter-face” not as an object but as a relation, a medium, that defines interaction. A transface has five dimensions: alterity (1) because, as a medium, the transface establishes a relation with something other than itself, and the operations (2) it enables. Being a relation, a transface is perceived only by these three effects: as a traversable (3) with flows (4) that traverse it, providing a traversal experience (5). We present an exploration of the transface concept with concrete examples from the literature and interviews with five designers. Finally, we explore and experiment, through a deck of cards, how the transfaces framework might translate into practical design questions.
+%N 5
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Catherine Letondal
+%A Sylvain Pauchet
+%A Guillaume Giroud
+%D 2025
+%P Article 50
+%K Interaction, design, theory, conceptual framework, design cards, surfaces, philosophy, faceless interaction, mid-air gestures, ecology of perception, creativity support
+
+%0 Journal Article
+%T Inviting Robot Touch (By Design)
+%V 12
+%U https://doi.org/10.1145/3549533
+%R 10.1145/3549533
+%X What is the role of touch in inviting social interaction with robots? Forms of functional haptics in collaboration and socially assistive robots, for example, indicate one pathway. But what of more naturalistic and affective forms of touch that are more inviting, that encourage pro-social behaviours? This is a tale of three loops. First, the haptic feedback loop, where human–human touch still remains underexplored, and where human–machine touch is produced through mechanical engineering as “force display” and perceived by the user as tactile. Second, the affective feedback loop, courtesy of Höök and Dumouchel and Damiano, where technical systems influence, and are influenced by, a human user corporeally. Bringing these loops together encourages interaction design to consider how touch and affect may more effectively invite a range of users to interact with social robots, and their role in the perception of Artificial Empathy.
+%N 2
+%J J. Hum.-Robot Interact.
+%I Association for Computing Machinery
+%A Mark Paterson
+%D 2023
+%P Article 16
+%K Haptics, affect, touch, embodiment, non-verbal communication, social robotics
+
+%0 Journal Article
+%T Enacting Human–Robot Encounters with Theater Professionals on a Mixed Reality Stage
+%V 14
+%U https://doi.org/10.1145/3678186
+%R 10.1145/3678186
+%X In this article, we report on methodological insights gained from a workshop in which we collaborated with theater professionals to enact situated encounters between humans and robots on a mixed reality stage combining VR with real-life interaction. We deployed the skills of theater professionals to investigate the behaviors of humans encountering robots to speculate about the kind of interactions that may result from encountering robots in supermarket settings. The mixed reality stage made it possible to adapt the robot’s morphology quickly, as well as its movement and perceptual capacities, to investigate how this together co-determines possibilities for interaction. This setup allowed us to follow the interactions simultaneously from different perspectives, including the robot’s, which provided the basis for a collective phenomenological analysis of the interactions. Our work contributes to approaches to HRI that do not work toward identifying communicative behaviors that can be universally applied but instead work toward insights that can be used to develop HRI that is emergent, and situation- and robot-specific. Furthermore, it supports a more-than-human-design approach that takes the fundamental differences between humans and robots as a starting point for the creative development of new kinds of communication and interaction.
+%N 1
+%J J. Hum.-Robot Interact.
+%I Association for Computing Machinery
+%A Marco C. Rozendaal
+%A Jered Vroon
+%A Maaike Bleeker
+%D 2024
+%P Article 1
+%K Enactments, Theater, Performativity, Situated Encounters, Mixed Reality Staging
+
+%0 Journal Article
+%T A Unified Model for Haptic Experience
+%V 32
+%@ 1073-0516
+%U https://doi.org/10.1145/3711842
+%R 10.1145/3711842
+%X Designed haptic feedback—technology-mediated touch feedback—has the potential to mediate positive and meaningful experiences. These experiences are rich and complex in nature and thus challenging to design. Established User Experience (UX) and Haptic Experience (HX) models describe the design of experiences; however, they are too general and evaluation-focused to inform haptic experience design. We review 104 publications designing haptic experiences and analyse how researchers consider pragmatic, hedonic and eudaimonic qualities of haptic experience. Our findings show that researchers mainly engage with the pragmatic qualities of the experience. We thus propose a unified model for HX for understanding the design of haptic experiences, combining key elements of UX and HX research to give haptic designers a tool for thinking about the rich and complex haptic experiences elicited by their designs. This raises open questions for haptic experience research, as designing mediated touch experiences through haptic technology remains&nbsp;challenging.
+%N 1
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Tor-Salve Dalsgaard
+%A Oliver Schneider
+%D 2025
+%P Article 9
+%K haptic experience, user experience, design
+
+%0 Journal Article
+%T Theory of Troubleshooting: The Developer’s Cognitive Experience of Overcoming Confusion
+%V 35
+%@ 1049-331X
+%U https://doi.org/10.1145/3800945
+%R 10.1145/3800945
+%X This paper introduces a Theory of Troubleshooting that is rooted in cognitive science. This theory helps software developers explain the challenges they face and the project risks that emerge as troubleshooting becomes difficult. We define troubleshooting as the cognitive problem-solving process of identifying, understanding, and constructing a mental model of the cause of an unexpected system behavior, and consider the cognitive process of troubleshooting to be an integral part of the activity of debugging. Troubleshooting is a particularly intense and draining aspect of software work, placing sustained demands on attention, working memory, and mental modeling. By surfacing and naming the confusion experience inherent in troubleshooting in terms of neurological and attentional dynamics, our theory explains how prolonged troubleshooting can deplete cognitive resources and lead to cognitive fatigue. In the study presented in this paper, we interview 27 professional developers about their troubleshooting experiences and follow a Constructivist Grounded Theory approach to construct a theory grounded in empirical data. Our theory contributes to research on Developer Experience by providing a cognitive foundation for understanding troubleshooting difficulty, fatigue, and sustainability risk—and offers practical implications for both research and industry.
+%N 12
+%J ACM Trans. Softw. Eng. Methodol.
+%I Association for Computing Machinery
+%A Arty Starr
+%A Margaret-Anne Storey
+%D 2026
+%P Article 418
+%K Developer Experience, Developer Productivity, Troubleshooting, Debugging
+
+%0 Journal Article
+%T Speculative Vulnerability: Uncovering the Temporalities of Vulnerability in People's Experiences of the Pandemic
+%V 6
+%U https://doi.org/10.1145/3555586
+%R 10.1145/3555586
+%X Pandemic-tracking apps may form a future infrastructure for public health surveillance. Yet, there has been relatively little exploration of the potential societal implications of such an infrastructure. In semi-structured interviews with 23 participants from India, the Middle East and North Africa (MENA), and the United States, we discussed attitudes and preferences regarding the deployment of apps that support contact tracing to contain the spread of COVID-19. Through interpretive analysis, we examined the relationship between persistent discomfort and vulnerability when using such apps. Such an examination yielded three temporal forms of vulnerability: real, anticipatory, and speculative. By identifying and defining the temporalities of vulnerability through an analysis of people's pandemic-related thoughts and experiences, we develop the overlapping discourses of humanistic infrastructure studies and infrastructural speculation. In doing so, we explore the concept of vulnerability itself and present implications for the study of vulnerability in Human-Computer Interaction (HCI) and for the oversight of app-based public health surveillance.
+%N CSCW2
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A John S. Seberger
+%A Ike Obi
+%A Mariem Loukil
+%A William Liao
+%A David J. Wild
+%A Sameer Patil
+%D 2022
+%P Article 485
+%K covid-19 pandemic, futuring, humanistic infrastructure studies, infrastructural speculation, pandemic-tracking apps, persistent discomfort, privacy concerns, speculative vulnerability, temporality
+
+%0 Journal Article
+%T Exploring the Design Space for Human-Food-Technology Interaction: An Approach from the Lens of Eating Experiences
+%V 29
+%@ 1073-0516
+%U https://doi.org/10.1145/3484439
+%R 10.1145/3484439
+%X Embedded in everyday practices, food can be a rich resource for interaction design. This article focuses on eating experiences to uncover how bodily, sensory, and socio-cultural aspects of eating can be better leveraged for the design of user experience. We report a systematic literature review of 109 papers, and interviews with 18 professional chefs, providing new understandings of prior HFI research, as well as how professional chefs creatively design eating experiences. The findings inform a conceptual framework of designing for user experience leveraging eating experiences. These findings also inform implications for HFI design suggesting the value of multisensory flavor experiences, external and internal sensory stimulation and deprivation, aspects of eating for communicating meaning, and designing with contrasting pleasurable and uncomfortable experiences. The article concludes with six charts as novel generative design tools for HFI experiences focused on sensory, emotional, communicative, performative, and temporal experiences.
+%N 2
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Tom Gayler
+%A Corina Sas
+%A Vaiva Kalnikaitė
+%D 2022
+%P Article 16
+%K Human-Food Interaction, food, eating, experience, body, sensory, emotional, communicative, performative, temporal, design, chefs, design space
+
+%0 Journal Article
+%T Pneunocchio: Towards Understanding the Design of Playful Bodily Extensions through a Pinocchio-Inspired Pneumatic Nose
+%V 10
+%U https://doi.org/10.1145/3831282
+%R 10.1145/3831282
+%X Bodily extensions, i.e., shape-changing wearables, are gaining traction in HCI as they allow wearers to learn about their bodies in novel ways. We see an opportunity for physiological sensors to drive bodily extensions as a way to foster self-awareness in playful ways, which led us to design “Pneunocchio”. Inspired by the Pinocchio tale, Pneunocchio features a nose-worn pneumatic inflatable that expands in response to changes in heart rate and electrodermal activity, making the wearer’s internal states more visible on their face. Participants in a study found that Pneunocchio can facilitate playful self-reflection, but it can also lead to social discomfort. The interview analysis revealed three themes: Pneunocchio as a social organ; dichotomy of perceived control; and heightened self-awareness of the body. We also present four considerations for the design of future playful physiological sensor-driven bodily extensions. Ultimately, with our work, we hope to aid HCI in helping people understand themselves.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Aryan Saini
+%A Srihari Sridhar
+%A Maria F. Montoya
+%A Rakesh Patibanda
+%A Aarushi Raheja
+%A Nathalie Overdevest
+%A Don Samitha Elvitigala
+%A Elise van den Hoven
+%A Florian Mueller
+%D 2026
+%P Article GAMES059
+%K embodiment, bodily extensions, pneumatics
+
+%0 Journal Article
+%T Reflection at Design Actualization (RDA): A Tool and Process For Research Through Game Design
+%V 10
+%U https://doi.org/10.1145/3831301
+%R 10.1145/3831301
+%X There is a growing interest in researching game design processes, artifacts, and culture through active game design. Tools and processes to support these attempts are limited, especially in terms of a) capturing smaller design decisions where rich tacit information is often situated, and b) visually tracking the project’s growth and evolution. To address this gap, we present Reflection at Design Actualization&nbsp;(RDA), an open source tool and process for collecting granular reflections at playtesting moments and automatically recording the playtests, bringing reflection and data collection closer to the point where design decisions concretize. Three researchers engaged with and evaluated RDA in three varied game development projects, adhering to the principles of autobiographical design. We illustrate the designer experience with RDA through three themes, namely, designer-routine compromise, designer-researcher persona consolidation, and mirror effect of RDA. We further discuss the tool’s challenges and share each designer’s personal experience as case studies.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Prabhav Bhatnagar
+%A Jianheng He
+%A Shamit Ahmed
+%A Andrés Lucero
+%A Perttu Hämäläinen
+%D 2026
+%P Article GAMES060
+%K game design, video games, tool development, autobiographical design, research-through-design, research-through-game-design
+
+%0 Journal Article
+%T Semantic-Driven and NLP-Powered Generation of the Heluo Cultural Landscape for Digital Heritage
+%V 19
+%@ 1556-4673
+%U https://doi.org/10.1145/3817050
+%R 10.1145/3817050
+%X The Heluo region’s distinctive terrain is essential to its cultural legacy, yet conventional visualization techniques are still labor-intensive and semantically constrained. We suggest a semantic-aware framework for recreating cultural landscapes from natural language descriptions in order to overcome this difficulty. The technology converts implicit spatial semantics into 3D layouts that are culturally coherent by combining dependency parsing with a rule-governed scene graph architecture. When compared to manual modeling, experimental validation shows that the suggested method reduces scene construction time by more than 85% while maintaining spatial logic. This approach offers a scalable and comprehensible technical base for digital cultural heritage reconstruction instead of pursuing unrestricted generative synthesis.
+%N 3
+%J J. Comput. Cult. Herit.
+%I Association for Computing Machinery
+%A Hui Liang
+%A Xue Wang
+%D 2026
+%P Article 45
+%K Semantic Scene Graph, Semantic-Driven, Heluo Culture, 3D Modeling, Natural Language Processing, Cultural Landscape Reconstruction, Digital Heritage
+
+%0 Journal Article
+%T Towards a Hierarchical User Requirement Structure for Upper Limb Assistive Robotics
+%V 14
+%U https://doi.org/10.1145/3698242
+%R 10.1145/3698242
+%X This article presents the results of an interdisciplinary study encompassing data collected from 108 in-depth interviews and 15 participatory workshops aimed at exploring the requirements of a diverse range of stakeholders in relation to assistive augmentative technologies. The study involved 39 post-stroke patients with hand paresis, 39 individuals with spinal cord injuries affecting upper limb function, 38 relatives and 65 healthcare professionals. Through qualitative analysis of the accumulated data, this research identified the multifaceted needs, preferences and aspirations of the study participants. We propose a structured hierarchy for user requirements, inspired by Maslow's hierarchy of needs. At the foundation of this pyramid are the essential functional requirements, forming the bedrock for the subsequent layers. Moving hierarchically, we identified reliability and security requirements, followed by usability and user experience considerations, recognition requirements and, finally, personal growth and self-fulfilment criteria. The foundational functional requirements must be fulfilled before other aspects can take precedence, creating a systematic approach to address the diverse needs of individuals with upper limb disabilities. The pyramid of requirements identified may significantly contribute to the scholarly community and lay the foundation for the development of assistive robotics that align with the desires of individuals with upper limb disabilities.
+%N 1
+%J J. Hum.-Robot Interact.
+%I Association for Computing Machinery
+%A Susanne Frennert
+%A Maria Pozzi
+%A Johanna Persson
+%A Mariagrazia D’Ippolito
+%A Donatella Mattia
+%A Eva Díez-Rodríguez
+%A Antonio Oliviero
+%A Sara Fernández-Canosa
+%A Fátima Villamayor Vega
+%A Alessandro Giannotta
+%A Simone Rossi
+%A Andrea D’avella
+%A Domenico Prattichizzo
+%D 2024
+%P Article 14
+%K Human-robot interaction, users’ needs and wants, assistive technologies
+
+%0 Journal Article
+%T How Play Evokes Empathy: Emotional Dynamics in a Perspective-Taking Game about Long COVID
+%V 10
+%U https://doi.org/10.1145/3831342
+%R 10.1145/3831342
+%X Long COVID is a debilitating, invisible condition affecting millions worldwide. Patients frequently face skepticism and social isolation due to an empathy gap that scalable interventions have yet to address. While serious games show promise for fostering chronic illness empathy, the emotional mechanisms through which gameplay drives empathy remain poorly understood. We developed My Pair of Shoes, a perspective-taking game simulating daily life with long COVID, and conducted an online mixed-methods experiment with 68 participants. Partial least squares structural equation modeling revealed that emotional variability in the control/power dimension positively predicted game-induced empathy (β = 0.477), while valence variability showed an unexpected negative association (β = − 0.361). Empathy, in turn, predicted personal helping intention (β = 0.564) and attitude toward structural help (β = 0.373). An exploratory thematic analysis of player diaries contextualized these findings, revealing responses ranging from deep engagement to defensive minimization. We derive design implications for perspective-taking games that leverage emotional dynamics to foster empathy.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Florian Enders
+%A Runjie Xie
+%A Daniel Fernández Galeote
+%A Benedikt Morschheuser
+%D 2026
+%P Article GAMES037
+%K emotion, empathy, attitude, helping, altruism, serious games, game-based learning, long COVID, chronic fatigue, chronic illness
+
+%0 Journal Article
+%T Reliability and Inter-rater Reliability in Qualitative Research: Norms and Guidelines for CSCW and HCI Practice
+%V 3
+%U https://doi.org/10.1145/3359174
+%R 10.1145/3359174
+%X What does reliability mean for building a grounded theory? What about when writing an auto-ethnography? When is it appropriate to use measures like inter-rater reliability (IRR)? Reliability is a familiar concept in traditional scientific practice, but how, and even whether to establish reliability in qualitative research is an oft-debated question. For researchers in highly interdisciplinary fields like computer-supported cooperative work (CSCW) and human-computer interaction (HCI), the question is particularly complex as collaborators bring diverse epistemologies and training to their research. In this article, we use two approaches to understand reliability in qualitative research. We first investigate and describe local norms in the CSCW and HCI literature, then we combine examples from these findings with guidelines from methods literature to help researchers answer questions like: "should I calculate IRR?" Drawing on a meta-analysis of a representative sample of CSCW and HCI papers from 2016-2018, we find that authors use a variety of approaches to communicate reliability; notably, IRR is rare, occurring in around 1/9 of qualitative papers. We reflect on current practices and propose guidelines for reporting on reliability in qualitative research using IRR as a central example of a form of agreement. The guidelines are designed to generate discussion and orient new CSCW and HCI scholars and reviewers to reliability in qualitative research.
+%N CSCW
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Nora McDonald
+%A Sarita Schoenebeck
+%A Andrea Forte
+%D 2019
+%P Article 72
+%K IRR, content analysis, inter-rater reliability, interviews, qualitative methods
+
+%0 Journal Article
+%T A Design Vocabulary for Data Physicalization
+%V 31
+%@ 1073-0516
+%U https://doi.org/10.1145/3617366
+%R 10.1145/3617366
+%X Although physical artifacts that represent data have been used for centuries, the research field—known as data physicalization—has only recently gained traction. Compared to data visualization, there is no established vocabulary for analyzing and discussing the properties of physicalizations. Through a grounded analysis of examples and literature, we propose a comprehensive design vocabulary, which consist of three separate, but connected parts: explicit variables, implicit properties, and consequential aspects. Explicit variables build on visual variables known from visualization and extend it to account for physicalization’s multi-modal nature. Implicit properties concern elements which are central to the design intention and user experience of physicalizations, yet are not a result of “explicit” encoding strategies. Finally, consequential aspects refer to unintentional effects of design decisions, that influence how a physicalization is experienced. Our work illustrates how physicalizations incorporate opportunities and challenges that are not afforded in other data representations, such as embodiment and imagined touch. With this, we contribute to generating theory on physicalization. Our design vocabulary can support (1) creators through informing their design processes and highlighting design strategies, (2) educators, and (3) academics and practitioners to analyse existing physicalizations, and reflect on the impact of design decisions on interpretation and experience.
+%N 1
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Eva Hornecker
+%A Trevor Hogan
+%A Uta Hinrichs
+%A Rosa Van Koningsbruggen
+%D 2023
+%P Article 2
+%K Visualization, InfoVis, user experience, data narrative, materiality, material turn, embodiment, design language
+
+%0 Journal Article
+%T SAVEstate: A Method for Documenting Player Reflection in Digital Games
+%V 10
+%U https://doi.org/10.1145/3831313
+%R 10.1145/3831313
+%X In recent years, interest in eudaimonic player experiences (PX) - concerning reflection, meaning-making, and personal growth - has increased. However, most games user research methods are not well-suited to study eudaimonic PX, as they have been developed to evaluate features of hedonic PX, such as flow, immersion, and playability. To more deeply explore eudaimonic PX, we require methods that can 1) investigate how moment-to-moment PX shapes player reflection and 2) explore how players reengage and reinterpret their experiences longitudinally. In this paper, we present SAVEstate, a method that uses documentation as a means of studying player reflection. SAVEstate consists of two phases: reflection-in-action and reflection-on-action, which allow researchers to probe players’ in-situ reflections and how they reengage with their gameplay, respectively. Using SAVEstate, we were able to observe in-situ meaning-making and connect it to post-game reflection-on-action, and view synchronous sensemaking across multiple participants. We also developed an open-source desktop application for researchers to adapt in their own SAVEstate deployments. We discuss implications for how researchers might use SAVEstate to conduct future research in meaningful PX.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Nisha Devasia
+%A Michele Newman
+%A Safinah Ali
+%A Julie A. Kientz
+%A Jin Ha Lee
+%D 2026
+%P Article GAMES061
+%K method, artifact, document theory, reflection, eudaimonia, meaningful player experience
+
+%0 Journal Article
+%T From Imagination to Innovation: Using Participatory Design Fiction to Envision the Future of Accessible Gaming Wearables for Players with Upper Limb Motor Disabilities
+%V 8
+%U https://doi.org/10.1145/3677073
+%R 10.1145/3677073
+%X The interest in enhancing video game interactions through wearable technology has grown, yet accessible gaming with wearables remains underexplored. This study employs participatory design fiction, enabling disabled gamers to envision a future with tailored gaming wearables while critiquing technology. We conducted a two-phase study. Phase one involved in-depth interviews with upper limb motor disability participants; we developed a fictitious gaming wearable by analyzing the data using reflexive thematic analysis. A smaller group iterated on the wearable in phase two to ideate on ideal futures with accessible gaming wearables. Using data and dialogic/performance analysis, we crafted a design fiction diegetic prototype as a tech review video. This research highlights disabled gamers' unique needs and experiences around gaming wearables. It offers an innovative diegetic prototype for accessible gaming tech. Our methodological contribution merges narrative inquiry and dialogic/performance analysis in participatory design fiction research, providing a valuable approach for future studies.
+%N CHI PLAY
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Georgia Loewen
+%A Karen Anne Cochrane
+%A Audrey Girouard
+%D 2024
+%P Article 308
+%K accessibility, design fiction, dialogic analysis, electromyography, movement based design, narrative inquiry, performance analysis, speculative design, video games, wearable technology
+
+%0 Journal Article
+%T From Regulation to Support: Centering Humans in Technology-Mediated Emotion Intervention in Care Contexts
+%V 9
+%U https://doi.org/10.1145/3757605
+%R 10.1145/3757605
+%X Enhancing emotional well-being has become an important focus in HCI and CSCW, with technologies and AI increasingly designed to track, manage, and regulate emotions. However, these approaches have faced criticism for potentially suppressing certain emotional experiences. Through a scoping review of 53 empirical studies from ACM proceedings implementing Technology-Mediated Emotion Intervention (TMEI), we examine current practices through lenses from HCI critical theories. Our analysis reveals emotion intervention mechanisms that extend beyond ''emotion regulation'' paradigms, identifying care-centered goals that prioritize non-judgmental emotional support and preserve users' identities. The findings demonstrate how researchers design technologies to generate artificial care, intervene in power dynamics, and nudge behavioral changes. By grounding our review in critical HCI scholarship, we contribute the concept of ''emotion support'' as an alternative approach to ''emotion regulation,'' emphasizing human-centered approaches to emotional well-being. This work advances the understanding of diverse human emotional needs beyond individualistic and cognitive perspectives, offering design implications that critically reimagine how artificial intelligence systems can honor emotional complexity, curate spaces for bad feelings, preserve human agency, and transform power dynamics in care contexts.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Jiaying "Lizzy" Liu
+%A Shuer Zhuo
+%A Xingyu Li
+%A Andrew Dillon
+%A Noura Howell
+%A Angela D. R. Smith
+%A Yan Zhang
+%D 2025
+%P Article CSCW424
+%K AI ethics, AI-mediated care work, care seeking, design justice, emotion AI, emotion regulation, emotion support, emotional wellbeing, mental health, psychological theory
+
+%0 Journal Article
+%T Governance of the Black Experience on Reddit: r/BlackPeopleTwitter as a Case Study in Supporting Sense of Virtual Community for Black Users
+%V 8
+%U https://doi.org/10.1145/3686920
+%R 10.1145/3686920
+%X Despite frequent efforts to combat racism, almost no research has explored how to cultivate positive experiences of thriving Black culture on Reddit. In this case study, we surveyed users of r/BlackPeopleTwitter (BPT)--a large, popular subreddit that showcases screenshots of hilarious or insightful social media posts made by Black people (mainly from Black Twitter). Our research questions seek to understand users' motivations for visiting BPT, how they experience a sense of virtual community (SOVC) and membership in BPT, and how BPT's governance influences these experiences. We find that that users come to BPT primarily for excellent humor and entertainment, sociopolitical context on issues relevant to Black people, and/or partaking in the shared Black experience. Black users are more likely to report higher SOVC and to identify as members, whereas non-Black users are more likely to identify as guests or visitors to the community. To protect Black expression, the BPT moderation team implemented a governance strategy for verifying racial identity and limiting participation to only verified users in certain threads. Our data suggest that this policy is a contentious but influential aspect of SOVC that simultaneously constructs and challenges the sense of the subreddit existing as a safe space for Black people. We synthesize these results by discussing how: differing platform affordances across Twitter and Reddit combine to cultivate a thriving Black community on Reddit; the need for Black authenticity on an otherwise anonymous platform can guide future research in identity verification; and the limitations of this study motivate future work to support all marginalized communities online.
+%N CSCW2
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A C. Estelle Smith
+%A Shamika Klassen
+%A Gale H. Prinster
+%A Chenhao Tan
+%A Brian C. Keegan
+%D 2024
+%P Article 381
+%K BIPOC, black reddit, black twitter, governance, identity, online communities, racism, reddit, safety, sense of virtual community, survey, verification
+
+%0 Journal Article
+%T Exploring the Lived Experience of Behavior Change Technologies: Towards an Existential Model of Behavior Change for HCI
+%V 30
+%@ 1073-0516
+%U https://doi.org/10.1145/3603497
+%R 10.1145/3603497
+%X The majority of behavior change and persuasive technologies are exclusively addressed to modify a specific behavior. However, the focus on behavior may cloud the “existential aspects” of the process of change. To explore the lived and meaning-laden experience of behavior change, we interviewed 23 individuals who have used behavior change technology in their everyday life. The study findings highlight that behavior change is tied to meanings that point to existential matters, relates to a nexus of life circumstances, and unfolds over long periods of time. By contrast, the technology used by the participants appears mostly to focus on the present target behavior, ignoring its links to the participants’ life “context” and “time,” also providing scarce help for sense-making. Based on these findings, we surface a preliminary “existential model of behavior change,” identify several barriers that may prevent the modification of behavior and propose some design suggestions to overcome them.
+%N 6
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Amon Rapp
+%A Arianna Boldi
+%D 2023
+%P Article 81
+%K Behavior change, persuasive technologies, self-tracking, personal informatics, existence, theoretical model
+
+%0 Journal Article
+%T Explanation Strategies as an Empirical-Analytical Lens for Socio-Technical Contextualization of Machine Learning Interpretability
+%V 6
+%U https://doi.org/10.1145/3492858
+%R 10.1145/3492858
+%X During a research project in which we developed a machine learning (ML) driven visualization system for non-ML experts, we reflected on interpretability research in ML, computer-supported collaborative work and human-computer interaction. We found that while there are manifold technical approaches, these often focus on ML experts and are evaluated in decontextualized empirical studies. We hypothesized that participatory design research may support the understanding of stakeholders' situated sense-making in our project, yet, found guidance regarding ML interpretability inexhaustive. Building on philosophy of technology, we formulated explanation strategies as an empirical-analytical lens explicating how technical explanations mediate the contextual preferences concerning people's interpretations. In this paper, we contribute a report of our proof-of-concept use of explanation strategies to analyze a co-design workshop with non-ML experts, methodological implications for participatory design research, design implications for explanations for non-ML experts and suggest further investigation of technological mediation theories in the ML interpretability space.
+%N GROUP
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Jesse Josua Benjamin
+%A Christoph Kinkeldey
+%A Claudia Müller-Birn
+%A Tim Korjakow
+%A Eva-Maria Herbst
+%D 2022
+%P Article 39
+%K explainable machine learning, explanation strategies, participatory design, post-phenomenology, subject-matter experts
+
+%0 Journal Article
+%T Brain-Computer Integration: A Framework for the Design of Brain-Computer Interfaces from an Integrations Perspective
+%V 30
+%@ 1073-0516
+%U https://doi.org/10.1145/3603621
+%R 10.1145/3603621
+%X Brain-computer interface (BCI) systems hold the potential to foster human flourishing and self-actualization. However, we believe contemporary BCI system design approaches unnecessarily limit these potentialities as they are approached from a traditional interaction perspective, producing command-response experiences. This article proposes to go beyond “interaction” and toward a paradigm of human-computer integration. The potential of this paradigm is demonstrated through three prototypes: Inter-Dream, a system that integrates with the brain's autonomic physiological processes to drive users toward healthy sleep states; Neo-Noumena, a system that integrates with the user's affective neurophysiology to augment the interpersonal communication of emotion; and PsiNet, a system that integrates interpersonal brain activity to amplify human connection. Studies of these prototypes demonstrate the benefits of the integration paradigm in realizing the multifaceted benefits of BCI systems, and this work presents the brain-computer integration framework to help guide designers of future BCI integrations.
+%N 6
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Nathan Semertzidis
+%A Fabio Zambetta
+%A Florian “Floyd” Mueller
+%D 2023
+%P Article 86
+%K Brain-computer interfaces, human-computer integration, EEG
+
+%0 Journal Article
+%T Validity and Rigour in Soma Design-Sketching with the Soma
+%V 28
+%@ 1073-0516
+%U https://doi.org/10.1145/3470132
+%R 10.1145/3470132
+%X We report on the design processes of two ongoing soma design projects: the Pelvic Chair and the Breathing Wings. These projects take a first-person, soma design approach, grounded in a holistic perspective of the mind and body (the soma). We contribute a reflective account of our soma design processes that deepens the field’s understanding of how soma design is achieved through first-person approaches. We show how we use our somas, our first-person experiences, to stimulate a design process, to prototype through and to use as a way of critiquing emerging designs. Grounding our analysis in new materialism, we show how our designs are in essence, “performative intra-actions”. Using our own somas, our designs open up for experiences within certain constraints, allowing for a material-discursive agency of sorts. Many different somas may be intra-acted through our designs, even if it was our somas who started them.
+%N 6
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Anna Ståhl
+%A Vasiliki Tsaknaki
+%A Madeline Balaam
+%D 2021
+%P Article 38
+%K Soma design, feminism, first-person perspectives, new materialism, design critique, design methods, sketching
+
+%0 Journal Article
+%T Cracks in the Success Narrative: Rethinking Failure in Design Research through a Retrospective Trioethnography
+%V 28
+%@ 1073-0516
+%U https://doi.org/10.1145/3462447
+%R 10.1145/3462447
+%X What can design researchers learn from our own and each other's failures? We explore “failure” expansively—turning away from tidy success narratives toward messy unfoldings and reflexive discomfort—through retrospective trioethnography. Our findings reflect on failures we identified in six past design research projects: issues of relational labor of deployment, mismatched designer/participant imaginaries, burden of participation, and invisibility of researcher labor. Our discussion contributes to broader reflections on shifting design research practice: (a) methodological considerations inviting others to engage failures through retrospective trioethnography, (b) letting go as a mode of research care, (c) possibilities for more candid research reporting, and (d) how centering failure may contribute to design justice by providing a technique for attending to harm and healing in design research practices. Throughout, we call for challenging success narratives in design research, and underscore the need for systemic changes in design research practice.
+%N 6
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Noura Howell
+%A Audrey Desjardins
+%A Sarah Fox
+%D 2021
+%P Article 42
+%K Failure, research-through-design, trioethography, autoethnography, reflection
+
+%0 Journal Article
+%T Beyond Initial Removal: Lasting Impacts of Discriminatory Content Moderation to Marginalized Creators on Instagram
+%V 8
+%U https://doi.org/10.1145/3637300
+%R 10.1145/3637300
+%X Recent work has demonstrated how content moderation practices on social media may unfairly affect marginalized individuals, for example by censoring women's bodies and misidentifying reclaimed terms as hate speech. This study documents and explores the direct experiences of marginalized creators who have been impacted by discriminatory content moderation on Instagram. Collaborating with our participants for over a year, we contribute five co-constructed narratives of discriminatory content moderation from advocates in trauma-informed care, LGBTQ+ sex education, anti-racism education, and beauty and body politics. In sharing these detailed personal accounts, not only do we shed light on their experiences with being blocked, banned, or deleted unfairly, but we delve deeper into the lasting impacts of these experiences to their livelihoods and mental health. Reflecting on their stories, we observe that content moderation on social media is deeply entangled with the situated experiences of offline discrimination. As such, we document how each participant experiences moderation through the lens of their often intersectional identities. Using participatory research methods, we collectively strategize ways to learn from these individual accounts and resist discriminatory content moderation, as well as imagine possibilities for repair and accountability.
+%N CSCW1
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Yim Register
+%A Izzi Grasso
+%A Lauren N. Weingarten
+%A Lilith Fury
+%A Constanza Eliana Chinea
+%A Tuck J. Malloy
+%A Emma S. Spiro
+%D 2024
+%P Article 23
+%K LGBTQ, algorithm bias, content moderation, digital activism, gender, hate speech, instagram, marginalization, race, shadowban, social media
+
+%0 Journal Article
+%T “Conversations with pigeons”: Capturing Players’ Lived Experience of Perspective Challenging Games
+%V 7
+%U https://doi.org/10.1145/3611051
+%R 10.1145/3611051
+%X Video games are increasingly designed to provoke reflection and challenge players’ perspectives. Yet we know little about how such perspective-challenging experiences come about in gameplay. In response, we used systematic self-observation diaries and micro-phenomenological interviews to capture players’ (n=15) lived experience of perspective challenges in purposely sampled games including Hatoful Boyfriend, The Stanley Parable, or Papers, Please. We found a sequence of trigger, reflection, and transformation constituting perspective-challenging experiences, matching Mezirow’s model of transformative learning. Most of these were game-related or ‘endo-game’, suggesting that medium self-reflection could be an overlooked part of everyday game reflection and appreciation. Reflections were accompanied by a wide range of emotions, including frequent epistemic emotions, and emotions could change drastically even during short gameplay experiences. Actual perspective change or transformation was rare. We construct a model of granular types of triggers, reflections, and transformations that can aid reflective game design.
+%N CHI PLAY
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Matthew Alexander Whitby
+%A Ioanna Iacovides
+%A Sebastian Deterding
+%D 2023
+%P Article 405
+%K games, lived experience, perspective, perspective challenge, reflection
+
+%0 Journal Article
+%T Stuck in Isabel's Garden: Anthropomorphic Metaphors and the Oversimplification of Digital Privacy
+%V 8
+%U https://doi.org/10.1145/3686947
+%R 10.1145/3686947
+%X Digital privacy is confusing. As such, technology companies deploy anthropomorphic metaphors to simplify what digital privacy means. By leveraging the familiarity of the body, such metaphors ostensibly make the intangible complexity of digital privacy graspable. Yet by anthropomorphizing technologies involved in the transformation of the discourse of privacy into a discourse of digital privacy, such metaphors confound the promise of ''more-than-human'' ontology. Through constant comparative analysis of the role that human embodiment plays in historical and contemporary discourses of privacy, this paper weighs the philosophical costs of using anthropomorphic metaphors to simplify the discourse of digital privacy. I argue that anthropomorphic metaphors problematically align contemporary technologies with an anachronistic discourse of the human, rather than productively surfacing more-than-human possibilities for understanding entangled modes of being. I provide theoretical implications for research in computing that hopes to harness the non-anthropocentric sensitivity of the ''more-than-human'' to effect responsible change in the world.
+%N CSCW2
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A John S. Seberger
+%D 2024
+%P Article 408
+%K anthropomorphism, discourse, history, metaphors, more-than-human, privacy
+
+%0 Journal Article
+%T Postphenomenological Insights from an In-the-Wild Collective Sensing System Deployment for PTSD Therapy
+%V 10
+%U https://doi.org/10.1145/3816986
+%R 10.1145/3816986
+%X Treatments like Cognitive Behavioral Therapy (CBT) have high clinical efficacy for a variety of mental health disorders. Their effectiveness, however, is often limited by low patient engagement with clinical homework. Novel technologies are accordingly being integrated into clinical mental health workflows, but this is a delicate endeavor and studies of in-the-wild clinical deployments remain rare in the CSCW and HCI communities. Lab-based and theoretical design studies are valuable first steps toward integration, but they struggle to disambiguate the real-world impacts of novel technologies on ecologically sensitive clinical environments as the relationships between human actors and technologies are co-constituted. We developed a collective sensing system meant to help contextualize patient homework exercises within a two-week CBT intensive outpatient program (IOP) for PTSD. We then conducted an in-the-wild field deployment study involving 20 patients and 10 clinicians over 15 months. The system received strong performance ratings for usefulness, usability, and preliminary efficacy, and, in interviews, patients and clinicians reported that it facilitated collaborative clinical homework review and accountability throughout the therapy process. We also found four themes related to its unexpected real-world impacts on CBT practice surrounding emotional processing, patient agency, accountability, and contextual trust. Given the observed complexity of relationships developed between patients, clinicians, and the collective sensing system, we ultimately draw from the philosophical tradition of postphenomenology and conduct a “variational cross-examination” of our findings to discuss implications for future deployments. Our work highlights the importance of clinical deployments and the subsequent value of postphenomenological analysis to the CSCW and HCI communities.
+%N 6
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Nathaniel Swinger
+%A Myeonghan Ryu
+%A Cynthia M. Baseman
+%A Kefan Xu
+%A Andrew M. Sherrill
+%A Rosa I. Arriaga
+%D 2026
+%P Article CSCW138
+%K Postphenomenology, PTSD, Prolonged Exposure Therapy, Psychotherapy, Cognitive Behavioral Therapy, Field Deployment, In-the-Wild, Collective Sensing System
+
+%0 Journal Article
+%T Do Control Input Metrics Capture Game Feel and Skill-Challenge Balance?
+%V 10
+%U https://doi.org/10.1145/3831322
+%R 10.1145/3831322
+%X Game feel – virtual sensation during the real-time control of virtual objects – is considered a central element of game design. A growing body of research investigates its impact on player experience. However, questions remain regarding how to study and analyse game feel, complicating evaluation and impeding our understanding of this phenomenon. Drawing from ecological psychology, we report on an experimental study to understand whether measures used in the study of skilled movement have potential in characterising game feel. We find that metrics derived from player control input distinguish between player skill levels and different kinds of game-feel in the same game. Among these, multifractality — a measure of complex nesting in player control movements — shows sensitivity to skill-challenge balance. We discuss the relationship of these measures to player experience and game feel experience. Collectively, our findings point to more fine-grained approaches to capturing game feel related to real-time control.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Roosa Piitulainen
+%A Dan Bennett
+%A Elisa D. Mekler
+%D 2026
+%P Article GAMES016
+%K player experience, skill-challenge balance, multifractal analysis, recurrence quantification analysis, skill, game feel, juice, control metrics
+
+%0 Journal Article
+%T The Complexity of Human Social Interactions Calls for Mixed Methods in HRI: Comment on “A Primer for Conducting Experiments in Human-robot Interaction,” by G. Hoffman and X. Zhao
+%V 10
+%U https://doi.org/10.1145/3439715
+%R 10.1145/3439715
+%X In this research note, we offer a comment on the “A Primer for Conducting Experiments in Human-robot Interaction,” by G. Hoffman and X. Zhao, suggesting that due to the complexity of human social reality quantitative methods should be integrated into a mixed method approach.
+%N 1
+%J J. Hum.-Robot Interact.
+%I Association for Computing Machinery
+%A Johanna Seibt
+%A Christina Vestergaard
+%A Malene F. Damholdt
+%D 2021
+%P Article 10
+%K Empirical research in HRI, mixed methods, responsible robotics
+
+%0 Journal Article
+%T A Design Framework for Smart Glass Augmented Reality Experiences in Heritage Sites
+%V 15
+%@ 1556-4673
+%U https://doi.org/10.1145/3490393
+%R 10.1145/3490393
+%X Despite the growing applications of smart glass Augmented Reality (AR) in heritage, there is not a framework that can serve as a base for designing meaningful and educational immersive heritage experiences. This article proposes such a prototype design framework for AR experiences in heritage sites, drawing on literature that connects affective experiences with learning and practically exploring AR as a non-didactic storytelling medium. Smart glass AR is considered here an important technology milestone for creating affective interactions, one that offers visitors/viewers new ways to experience, embody, and have a physical and social interaction with a localized past and learn about it.
+%N 4
+%J J. Comput. Cult. Herit.
+%I Association for Computing Machinery
+%A Mariza Dima
+%D 2022
+%P Article 66
+%K Augmented Reality, smart glasses, heritage, affect, narrative, storytelling, framework, Hololens
+
+%0 Journal Article
+%T Tech-Art-Theory: Improvisational Methods for HCI Learning and Teaching
+%V 5
+%U https://doi.org/10.1145/3449156
+%R 10.1145/3449156
+%X This paper explores the nature and potential of improvisation as a method for learning and teaching in CSCW and HCI. It starts by reviewing concepts of improvisational learning in classic and more recent work in educational theory, art and music, and HCI that emphasize the reconstructive, materially-driven, error-engaged, transgressive, and collaborative nature of human learning processes. It then describes three pedagogical interventions of our own in which improvisational techniques were deployed as methods of teaching and learning. From this integrated study, we report specific pedagogical conditions (socio-material evaluations, multi-sensory practices, and making safe spaces for error) that can support improvisational learning, and three common challenges of HCI pedagogy relevance, assessment, and inclusion that improvisational methods can help to address.
+%N CSCW1
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Laewoo Kang
+%A Steven Jackson
+%D 2021
+%P Article 82
+%K art, ethnography, improvisation, learning, music, pedagogy, performance
+
+%0 Journal Article
+%T Threat Modeling Healthcare Privacy in the United States
+%V 32
+%@ 1073-0516
+%U https://doi.org/10.1145/3704634
+%R 10.1145/3704634
+%X The landscape of digital privacy risks faced by individuals seeking abortions has grown increasingly complex following the overturn of Roe v. Wade. Reproductive healthcare providers are uniquely positioned to offer critical privacy guidance. We conducted interviews with 22 reproductive healthcare providers across the U.S. to explore their perceptions of privacy threats for abortion-seeking patients and the types of guidance they provide. Our findings show that providers are most concerned about privacy risks for vulnerable patients—minors, individuals seeking gender-affirming care, and those in abusive relationships—particularly regarding information that could be intercepted by people close to them, such as partners or relatives. However, providers generally do not perceive government surveillance or hostile actors as major threats to abortion-seeking patients. We conclude with an updated notion of informed consent and preliminary recommendations for ways healthcare providers can revise their threat models to better support the privacy of abortion-seeking patients.
+%N 1
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Nora McDonald
+%A Alan Luo
+%A Phoebe Moh
+%A Michelle L. Mazurek
+%A Nazanin Andalibi
+%D 2025
+%P Article 8
+%K Reproductive health, reproductive justice, healthcare, privacy, vulnerable populations
+
+%0 Journal Article
+%T From Data Activism to Activism in a Time of Data-Centrism: Affirming Epistemological Heterogeneity in Social Movements
+%V 9
+%U https://doi.org/10.1145/3710911
+%R 10.1145/3710911
+%X In this paper, we seek to understand how grassroots activists, operating within the hegemony of data-centrism, are often disempowered by data even as they appropriate it towards their own ends. We posit that the shift towards data-driven governance and organizing, by elevating a particular epistemology, can pave over other ways of knowing that are central to social movement practices. Building on Muravyov's [102] concept of ''epistemological ambiguity,'' we demonstrate how data-focused activism requires complex navigations between data-based epistemologies and the heterogeneous, experiential, and relational epistemologies that characterize social movements. Through three case studies (two drawn from existing literature and the third being an original analysis), we provide an analytical model of how generative epistemological refusals can support more value-aligned navigations of epistemological ambiguity that resist data-centrism. Finally, we suggest how these findings can inform pedagogy, research, and technology design to support communities navigating datafied political arenas.
+%N 2
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A McKane Andrus
+%A Sucheta Ghoshal
+%A Sayamindu Dasgupta
+%D 2025
+%P Article CSCW013
+%K counter-data, critical data literacy, data activism, data epistemologies, data justice, grassroots social movements, housing justice, refusal
+
+%0 Journal Article
+%T The Flaky Accretions of Infrastructure: Sociotechnical Systems, Citizenship, and the Water Supply
+%V 5
+%U https://doi.org/10.1145/3479570
+%R 10.1145/3479570
+%X The convergence of networked digital infrastructures and built environments have given rise to the "urban user", a conflation of "the user" and "the resident" or "the citizen". The urban user and the city infrastructures are mutually constituted phenomena formed through the interactions between them. In this research, we contribute an ethnographic study that focuses on the everyday interactions between the urban user and water infrastructures in Pune, India. Using Nikhil Anand's concept of "hydraulic citizenship" to analyze our ethnographic data, we showcase the mutually constitutive process of infrastructuring and subjectivization of the "citizen", bringing attention to the ad hoc, heterogeneously constituted water infrastructures in Pune that aspire to be "smart" even before becoming functional infrastructures. In doing so, we hope to expand possible research trajectories within smart city research agendas by decoupling it from Western assumptions and also by linking them to an interactional account of the everyday relationships among residents, infrastructures, and municipalities.
+%N CSCW2
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Tejaswini Joshi
+%A Jeffrey Bardzell
+%A Shaowen Bardzell
+%D 2021
+%P Article 426
+%K citizenship, hci4d, india, infrastructure, smart cities, urban informatics, water
+
+%0 Journal Article
+%T From Flow to Fuse: A Cognitive Perspective
+%V 5
+%U https://doi.org/10.1145/3474683
+%R 10.1145/3474683
+%X The concept of flow is used extensively in HCI, video games, and many other fields, but its prevalent definition is conceptually vague and alternative interpretations have contributed to ambiguity in the literature. To address this, we use cognitive science theory to expose inconsistencies in flow's prevalent definition, and introduce fuse, a concept related to flow but consistent with cognitive science, and defined as the "fusion of activity-related sensory stimuli and awareness''. Based on this definition, we develop a preliminary model that hypothesizes fuse's underlying cognitive processes. To illustrate the model's practical value, we derive a set of design heuristics that we exemplify in the context of video games. Together, the fuse definition, model and design heuristics form our theoretical framework, and are a product of rethinking flow from a cognitive perspective with the purpose of improving conceptual clarity and theoretical robustness in the literature.
+%N CHI PLAY
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Kyros Jalife
+%A Casper Harteveld
+%A Christoffer Holmgård
+%D 2021
+%P Article 256
+%K cognitive science, design heuristics, flow, fuse, theoretical model, video games
+
+%0 Journal Article
+%T MetaCogs: Mitigating Executive Dysfunction via Agent-based Modeling for Metacognitive Strategy Development
+%V 15
+%@ 1936-7228
+%U https://doi.org/10.1145/3514254
+%R 10.1145/3514254
+%X Executive functions (EF) are a collection of cognitive domains governing task initiation, motor planning, attention, and goal-oriented action. Difficulties with EF have marked impacts on adaptive living skills, learning outcomes, and quality of life for people with cognitive and psychosocial disabilities, as well as the broader population. While there is considerable research interest in EF training intervention for disabled populations, very few studies explore metacognitive intervention for people with cognitive disabilities. Metacognition comprises conscious beliefs and strategies around task management and goal setting. Metacognitive awareness has been shown to mediate the effects of executive function on self-regulated learning. Metacognitive interventions have also shown promise in general education, military training, and medical practice. We present a virtual reality experience deploying agent-based modeling to support explicit metacognitive strategy instruction for undergraduate students of all neurotypes. Our results support that explicit instructional material explaining executive function and metacognition in relation to problem-solving experiences influenced participant self-concept and awareness of personal traits and cognitive processes.
+%N 3
+%J ACM Trans. Access. Comput.
+%I Association for Computing Machinery
+%A Rua M. Williams
+%A Kiana Alikhademi
+%A Imani N. S. Munyaka
+%A Juan E. Gilbert
+%D 2022
+%P Article 24
+%K Metacognition, executive function, autism, ADHD, virtual reality
+
+%0 Journal Article
+%T Two Years or More of Co-speculation: Polylogues of Philosophers, Designers, and a Tilting Bowl
+%V 29
+%@ 1073-0516
+%U https://doi.org/10.1145/3514235
+%R 10.1145/3514235
+%X This article investigates new relations with things that are expansive and inclusive of the pluralities and differences within our entanglements with technologies. We do this by extending our commitments to the methodological approaches of material speculation and co-speculation that led us to engage in multi-year conversations between ourselves as design researchers, philosophers, and a counterfactual artifact we designed, known as a Tilting Bowl. The philosophers lived with the Tilting Bowl during this period. We call these conversations, polylogues, of which the aim is to co-speculate on a range of new possible relations by which to consider living with technological things. The contributions of our article are two-fold. Firstly, through our polylogues, we offer descriptions of three relations with things. These include (1) non-anthropocentric care: care that is non-anthropocentric and existential; (2) non-presumptive relations: not-knowing in relating to and engaging with things; and (3) ideologized relations: ideologies that frame relations with technologies. Secondly, the article elaborates and critically reflects on co-speculation as a method for relational and situated knowing that can be of benefit to HCI researchers.
+%N 5
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Ron Wakkary
+%A Doenja Oogjes
+%A Armi Behzad
+%D 2022
+%P Article 47
+%K Postphenomenology, posthumanism, co-speculation, material speculation, human-technology relations
+
+%0 Journal Article
+%T Demonstrating Interaction: The Case of Assistive Technology
+%V 29
+%@ 1073-0516
+%U https://doi.org/10.1145/3514236
+%R 10.1145/3514236
+%X Technology “demos” have become a staple in technology design practice, especially for showcasing prototypes or systems. However, demonstrations are also commonplace and multifaceted phenomena in everyday life, and thus have found their way into empirical research of technology use. In spite of their presence in HCI, their methodical character as a research tool has so far received little attention in our community. We analysed 102 video-recorded demonstrations performed by visually impaired people, captured in the context of a larger ethnographic study investigating their technology use. In doing so, we exhibit core features of demonstrational work and discuss the relevance of the meta-activities occurring around and within demonstrations. We reflect on their value as an approach to doing HCI research on assistive technologies (AT), for enabling shared understanding and letting us identify opportunities for design. Lastly, we discuss their implications as a research instrument for accessibility and HCI research more broadly.
+%N 5
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Gisela Reyes-Cruz
+%A Joel E. Fischer
+%A Stuart Reeves
+%D 2022
+%P Article 48
+%K Demonstration, methods, visual impairments, emca
+
+%0 Journal Article
+%T Personal Informatics for Sport: Meaning, Body, and Social Relations in Amateur and Elite Athletes
+%V 25
+%@ 1073-0516
+%U https://doi.org/10.1145/3196829
+%R 10.1145/3196829
+%X Technological advances in wearable computing are changing the sports domain. A variety of Personal Informatics (PI) tools are starting to provide support and improve athletes’ performance in many sports. In this article, we interviewed 20 amateur and elite athletes of different disciplines, using an array of PI devices, to explore how sports, as well as athletes’ experience, are affected by such instruments. We discovered that amateur athletes present different patterns of usage compared to elite ones. Moreover, we found that elite athletes make sense of their data by exploiting the knowledge they have about their own body and sports practice. We then proposed four considerations for design that we believe should be explored in the future, to reflect on how self-tracking is changing our perspective on sports, and, by and large, on our everyday life.
+%N 3
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Amon Rapp
+%A Lia Tirabeni
+%D 2018
+%P Article 16
+%K Personal Informatics, Quantified Self, amateur athletes, elite athletes, information visualization, self-tracking, sport, wearable devices
+
+%0 Journal Article
+%T A Design Framework for Ingestible Play
+%V 30
+%@ 1073-0516
+%U https://doi.org/10.1145/3589954
+%R 10.1145/3589954
+%X Ingestible sensors have become smaller and more powerful and allow us to envisage new human-computer interactions and bodily play experiences inside our bodies. Users can swallow ingestible sensors, which facilitate interior body sensing functions that provide data on which play experiences can be built. We call bodily play that uses ingestible sensors as play technologies “ingestible play”, and we have adopted a research-through-design (RtD) approach to investigate three prototypes. For each prototype, we conducted a field study to understand the player experiences. Based upon these results and practical design experiences, we have developed a design framework for ingestible play. We hope this work can guide the future design of ingestible play; inspire the design of play technologies inside the human body to expand the current bodily play design space; and ultimately extend our understanding of how to design for the human body by considering the bodily experience of one’s interior body.
+%N 4
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Zhuying Li
+%A Yan Wang
+%A Josh Andres
+%A Nathan Semertzidis
+%A Stefan Greuter
+%A Florian Mueller
+%D 2023
+%P Article 58
+%K Body-centric interaction, interior body, ingestible sensors, human-computer integration
+
+%0 Journal Article
+%T GROUPTHINK: Telepresence and Agency During Live Performance
+%V 5
+%U https://doi.org/10.1145/3533610
+%R 10.1145/3533610
+%X Live performers often describe "playing to the audience" as shifts in emphasis, timing and even content according to perceived audience reactions. Traditional staging allows the transmission of physiological signals through the audience's eyes, skin, odor, breathing, vocalizations and motions such as dancing, stamping and clapping, some of which are audible. The Internet and other mass media broaden access to live performance, but they efface traditional channels for "liveness," which we specify as physiological feedback loops that bind performers and audience through shared agency. During online events, contemporary performers enjoy text and icon-based feedback, but current technology limits expression of physiological reactions by remote audiences. Looking to a future Internet of Neurons where humans and AI co-create via neurophysiological interfaces, this paper examines the possibility of reestablishing audience agency during live performance by using hemodynamic sensors while exploring the potential of AI as a creative collaborator.
+%N 4
+%J Proc. ACM Comput. Graph. Interact. Tech.
+%I Association for Computing Machinery
+%A Ali Hossaini
+%A Oliver Gingrich
+%A Shama Rahman
+%A Mick Grierson
+%A Joshua Murr
+%A Alan Chamberlain
+%A Alain Renaud
+%D 2022
+%P Article 39
+%K artificial intelligence, human interaction/interface, music, performance
+
+%0 Journal Article
+%T E Pluribus Unum: Using Conceptual Metaphor Theory to Explore and Support Mixed-Ability Workplaces
+%V 5
+%U https://doi.org/10.1145/3479528
+%R 10.1145/3479528
+%X Even when they are able to secure employment, people with cognitive disabilities typically encounter significant difficulties in the workplace. In this paper, we focus on Mixed-Ability workplaces: work settings in which people without disabilities and with different types of disabilities collaborate on a daily basis. The case study for our exploratory research is a university library that has been able to support a mixed-ability work setting for over four years. We describe how a theory from cognitive linguistics (Conceptual Metaphor Theory) can be used to explore the challenges that people encounter in mixed-ability workplaces, identify the cognitive processes that differ between neurotypical team leaders and workers with cognitive disabilities, and translate these findings into design recommendations for embodied technologies that support mixed-ability workplaces.
+%N CSCW2
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Francesco Cafaro
+%A Erin Brady
+%A Sowmya Chandra
+%A Ulka Patil
+%A Abhijeet Saxena
+%D 2021
+%P Article 384
+%K conceptual metaphor theory, design, embodied cognition, embodied interaction, libraries, mixed-ability workplaces, tangible interaction
+
+%0 Journal Article
+%T The Effects of VR Environments on the Acceptance, Experience, and Expectations of Cultural Heritage Learning
+%V 13
+%@ 1556-4673
+%U https://doi.org/10.1145/3352933
+%R 10.1145/3352933
+%X This article attempts to understand how present Virtual Reality (VR) environments can contribute to enhancing the communication of cultural heritage by providing an experience of the past that is acceptable for the younger generation and how museums and cultural institutions should adopt and use such technologies. Aspects of acceptance, experience, and expectation of VR with the underlying values are not well understood but are important for the sustainability of the communication of cultural heritage as a bequest to future generations. We conducted a combined quantitative--qualitative study on the participants who have various prior experience with gaming and VR, and different levels of knowledge on the history presented within the virtual environment. This study investigates how participants accept and are stimulated in terms of personal experience and their expectations and ideas for the future of museums if VR is used for enhancing the learning of cultural heritage. Prior gaming and VR experience were investigated to see whether they do indeed influence the preference for using VR for learning cultural heritage. We demonstrated that particular age groups and background are especially agreeable to virtual reality as environments for learning and experiencing cultural heritage, regardless of their knowledge of the historical context of the virtually reconstructed site. Our findings also revealed important behaviours in our demographics group with regards to user preferred length of time and the believability of the virtual environment and how it influences aspects of their experience such as the exploration of the heritage site, familiarity, and meaning making. The study has implications for the use of VR for enhancing the experience of cultural heritage in museums and cultural institutions.
+%N 1
+%J J. Comput. Cult. Herit.
+%I Association for Computing Machinery
+%A Eugene Ch’ng
+%A Yue Li
+%A Shengdan Cai
+%A Fui-Theng Leow
+%D 2020
+%P Article 7
+%K Digital heritage, digital technology, technology acceptance, virtual heritage, virtual reality
+
+%0 Journal Article
+%T Color Picking: The Initial 20s
+%V 13
+%@ 1544-3558
+%U https://doi.org/10.1145/2883613
+%R 10.1145/2883613
+%X Color pickers are widely used in all kinds of display applications. They vary greatly in their utility, depending on user expertise. We focus on nonprofessional, occasional users. Such users may spend from a few seconds up to a few minutes to select a color. Yet, typically they reach final accuracy within the initial 20s. Additional effort leads to random walks in the neighborhood of the target. We explore the efficaciousness of five generic color pickers, analyzing the results in terms of generic user interface properties. There is a major dichotomy between three-slider interfaces, and those that offer some form of 2D selectivity. The accuracy in rgb coordinates is about one-tenth to one-twentieth of the full scale (often 0--255 in r, g, and b), whereas a little over 100 hues are resolved. The most efficient color picker, which is presently rarely used in popular applications, is much more efficient than the worst one. We speculate that this derives from a closer match to the user’s internal representation of color space. The study results in explicit recommendations for the implementation of user-friendly and efficient color tools.
+%N 3
+%J ACM Trans. Appl. Percept.
+%I Association for Computing Machinery
+%A Jan Koenderink
+%A Andrea Van Doorn
+%A Vebjørn Ekroll
+%D 2016
+%P Article 13
+%K Color pickers
+
+%0 Journal Article
+%T Objective Measures of Cognitive Load Using Deep Multi-Modal Learning: A Use-Case in Aviation
+%V 5
+%U https://doi.org/10.1145/3448111
+%R 10.1145/3448111
+%X The capability of measuring human performance objectively is hard to overstate, especially in the context of the instructor and student relationship within the process of learning. In this work, we investigate the automated classification of cognitive load leveraging the aviation domain as a surrogate for complex task workload induction. We use a mixed virtual and physical flight environment, given a suite of biometric sensors utilizing the HTC Vive Pro Eye and the E4 Empatica. We create and evaluate multiple models. And we have taken advantage of advancements in deep learning such as generative learning, multi-modal learning, multi-task learning, and x-vector architectures to classify multiple tasks across 40 subjects inclusive of three subject types --- pilots, operators, and novices. Our cognitive load model can automate the evaluation of cognitive load agnostic to subject, subject type, and flight maneuver (task) with an accuracy of over 80%. Further, this approach is validated with real-flight data from five test pilots collected over two test and evaluation flights on a C-17 aircraft.
+%N 1
+%J Proc. ACM Interact. Mob. Wearable Ubiquitous Technol.
+%I Association for Computing Machinery
+%A Justin C. Wilson
+%A Suku Nair
+%A Sandro Scielzo
+%A Eric C. Larson
+%D 2021
+%P Article 40
+%K cognitive load classification, deep learning, virtual reality, workload
+
+%0 Journal Article
+%T Design for Rituals of Letting Go: An Embodiment Perspective on Disposal Practices Informed by Grief Therapy
+%V 23
+%@ 1073-0516
+%U https://doi.org/10.1145/2926714
+%R 10.1145/2926714
+%X People increasingly live their lives online, accruing large collections of digital possessions, which symbolically represent important relationships, events, and activities. Most HCI research on bereavement focuses on retaining these significant digital possessions to honor the departed. However, recent work suggests that significant digital possessions may complicate moving on; they function as both comforting and painful reminders but currently provide inflexible methods for disposal. A few works have investigated the disposal of digital objects as a means of letting go. To better understand this we interviewed 10 psychotherapists who employ rituals of letting go to help patients overcome loss in situations such as a divorce, a breakup, or a stillbirth. Patients disposed of either natural artifacts or symbolic personal possessions through actions such as burning, burying, or placing in a body of water. Therapists noted that people increasingly have digital possessions, and that the act of deletion does not offer the same cathartic sense of release as disposal of material artifacts. Based on the analysis of this grief therapy, we propose a new conceptual framework for rituals of letting go that highlights temporality, visibility, and force. It provides a vocabulary to talk about disposal. We then offer design implications connecting the rituals of letting go to the disposal of digital things. Based on our interviews and analytic framework, we propose novel technologies that better connect the embodied nature of letting go rituals to the process of digital disposal.
+%N 4
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Corina Sas
+%A Steve Whittaker
+%A John Zimmerman
+%D 2016
+%P Article 21
+%K Artifact disposal, embodiment, grief, rituals of letting go
+
+%0 Journal Article
+%T Playful Resilience: Empowering Recovery through Autobiographical Game-Based Storytelling in the Opioid Epidemic
+%V 8
+%U https://doi.org/10.1145/3677095
+%R 10.1145/3677095
+%X The opioid epidemic is a persistent public health problem throughout Canada, with opioid-related deaths spiking during the COVID-19 pandemic. Focusing on Brantford and Hamilton, Ontario, which have high rates of opioid poisoning, this participatory game jam project examines how 21 adults (ages 18+) with a history of opioid addiction make sense of their life experiences through the processes of autobiographical game-based storytelling, including ideation, narrative design, and environmental storytelling. Phenomenological interviews, processual artifacts like concept sketches, doodles, and reflections, and game prototypes generated through Scratch, Twine, and Bitsy facilitated the exploration of six key phenomena representing autobiographical game-based storytelling: maze metaphors, decision-making, compact games, morality and religion, resilience, and social communion. This interdisciplinary project explores how game-based storytelling supports recovery and restores dignity among adults experiencing opioid addiction while raising awareness of health inequities, thereby humanizing the opioid crisis.
+%N CHI PLAY
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Sandra Danilovic
+%A Kenny Chee
+%A Michelle Skop
+%D 2024
+%P Article 330
+%K applied phenomenology, autobiographical game-based storytelling, community-engaged research, game jams, opioid addiction, sense-making
+
+%0 Journal Article
+%T Summary Statistics and Material Categorization in the Visual Periphery
+%V 14
+%@ 1544-3558
+%U https://doi.org/10.1145/2967498
+%R 10.1145/2967498
+%X Material categorization from natural texture images proceeds quickly and accurately, supporting a number of visual and motor behaviors. In real-world settings, mechanisms for material categorization must function effectively based on the input from foveal vision, where image representation is high fidelity, and the input from peripheral vision, which is comparatively impoverished. What features support successful material categorization in the visual periphery, given the known reductions in acuity, contrast sensitivity, and other lossy transforms that reduce the fidelity of image representations? In general, the visual features that support material categorization remain largely unknown, but recent work suggests that observers’ abilities in a number of tasks that depend on peripheral vision can be accounted for by assuming that the visual system has access to only summary statistics (texture-like descriptors) of image structure. We therefore hypothesized that a model of peripheral vision based on the Portilla-Simoncelli texture synthesis algorithm might account for material categorization abilities in the visual periphery. Using natural texture images and synthetic images made from these stimuli, we compared performance across material categories to determine whether observer performance with natural inputs could be predicted by their performance with synthetic images that reflect the constraints of a texture code.
+%N 2
+%J ACM Trans. Appl. Percept.
+%I Association for Computing Machinery
+%A Benjamin Balas
+%A Catherine Conlin
+%A Dylan Shipman
+%D 2016
+%P Article 8
+%K Material categorization, natural images, peripheral vision, texture synthesis
+
+%0 Journal Article
+%T Articulation Work and the Management of Intersubjectivity Disjunctures in Offshored Production
+%V 7
+%U https://doi.org/10.1145/3579458
+%R 10.1145/3579458
+%X Since the move away from integrated value chains in production in the 1980s, the outsourcing and offshoring of various aspects of manufacturing has become commonplace. This has led to global production and marketing relationships between enterprises in numerous different countries, a prominent axis being between Europe and Asia. This paper reports on a study of one such offshoring relationship between a German SME (Small and Medium Enterprise) and their Chinese subsidiary, the trials and tribulations of the collaboration between them, and the implications of this for our understanding of how articulation work might be best supported in the context of global production. We also look at how a separate entity, which we term an 'articulation hub', was established to support articulation between the sites. While a number of studies have looked at articulation work in Global Software Development (GSD), there are very few ethnographic studies of offshored manufacturing, despite the unique challenges it presents. We find here that issues arise not only because of differences in technology environments, infrastructures, and cultural expectations, but also because of differing development strategies and business philosophies. The core problem confronting articulation work in offshored production is the difficulty of arriving at a mutually-grounded intersubjectivity, where shared assumptions about working practices and their relative importance and value can be trusted to apply, leading to what we term 'intersubjectivity disjunctures'. These disjunctures have a number of important implications for accomplishing articulation work. This paper offers a number of contributions to CSCW. First, it adds to a very thin corpus of CSCW-relevant ethnographic studies of global manufacturing. Second, it finds that articulation work in offshored production is less closely-coupled than it is in other distributed settings, making conventionally promoted solutions, such as knowledge sharing and relationship building, less relevant. Third, it reveals how differences in moral reasoning can result in different sites assigning very different priorities to articulation work. Finally, while articulation work is typically seen to be invisible work in CSCW, we argue that, in this context, there are a number of ways in which using a separate hub to actively render articulation work visible may be the best solution.
+%N CSCW1
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Jingjing Liu
+%A Xun Wang
+%A Peter Tolmie
+%A Volker Wulf
+%D 2023
+%P Article 25
+%K German-Chinese collaboration, HQ-subsidiary interaction, SME, articulation work, ethnography, industrial production, intersubjectivity, offshoring
+
+%0 Journal Article
+%T Characterising CSCW Research on Human-Robot Collaboration
+%V 8
+%U https://doi.org/10.1145/3640999
+%R 10.1145/3640999
+%X Human-Robot Collaboration (HRC) is an increasingly prominent topic in CSCW. From telepresence systems through field robots for extreme missions to social robots in homes, HRC is becoming a recurring theme across a broad range of CSCW research. Based on the growing interest, we explore the coupling of the field of CSCW and research on robotics at this critical time. This paper presents a primary and secondary literature review of CSCW proceedings and venues for robotics research. We identified 29 CSCW papers that contribute to the body of HRC research and analyse the foundations on which these papers rely. Then, we identified 138 papers published in robotics outlets that either (1) cite one or more CSCW papers, or (2) use the term CSCW. We discuss how CSCW is currently contributing to HRC research through five research topics: Sociomateriality, teamwork, awareness, embodiment, and communication. The paper contributes by offering three key future pathways for expanding this area of research, outlining questions and gaps that have yet to be explored for (1) expanding the application domains and diversifying robot types for HRC, (2) methodological implications for HRC, and (3) learning from human collaboration.
+%N CSCW1
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Stine S. Johansen
+%A Claire Brophy
+%A Markus Rittenbruch
+%A Jared W. Donovan
+%D 2024
+%P Article 160
+%K cobots, collaborative robots, literature review
+
+%0 Journal Article
+%T Experiential Observations: An Ontology Pattern-Based Study on Capturing the Potential Content within Evidences of Experiences
+%V 16
+%@ 1556-4673
+%U https://doi.org/10.1145/3586078
+%R 10.1145/3586078
+%X Modelling the knowledge behind human experiences is a complex process: it should take into account, among others, the activities performed, human observations and the documentation of the evidence. To represent this knowledge in a declarative way means to support data interoperability in the context of cultural heritage artefacts, as linked datasets on experience documentation have started to appear. With this objective in mind, we describe a study based on an ontology design pattern for modelling experiences through observations, which are considered indirect evidence of a mental process (i.e., the experience). This pattern highlights the structural differences between types of experiential documentation, such as diaries and social media, providing a guideline for the comparability between different domains and for supporting the construction of heterogeneous datasets based on an epistemic compatibility. We have performed not only a formal evaluation over the pattern but also an assessment through a series of case studies. This approach includes (a) the analysis of interoperability among two case studies (reading through social media and historical sources); (b) the development of an ontology for collecting evidences of reading, which reuses the proposed pattern; and (c) the inspection of experience in humanities datasets.
+%N 3
+%J J. Comput. Cult. Herit.
+%I Association for Computing Machinery
+%A Alessio Antonini
+%A Alessandro Adamou
+%A Mari Carmen Suárez-Figueroa
+%A Francesca Benatti
+%D 2023
+%P Article 58
+%K ICT technologies in support of creating new cultural experiences or digital artefacts; metadata, classification schema, ontologies and semantic processing for CH multimedia repositories; knowledge patterns; digital humanities; intangible cultural heritage; human experience studies
+
+%0 Journal Article
+%T Opening Up Human-Robot Collaboration
+%V 9
+%U https://doi.org/10.1145/3757640
+%R 10.1145/3757640
+%X As we see robots being deployed into new places in everyday life, questions arise about what 'human-robot collaboration' (HRC) might look like there. At the same time, HRC researchers are looking to CSCW for better conceptualisations of 'collaboration', and recent work has called for more CSCW-oriented studies of HRC to support this. We address this via an ethnomethodological study of encounters between pedestrians and food delivery robots on public streets. Our analysis--using video recorded fragments of what happens on the streets--demonstrates how passers-by continuously manage walking trajectories in ways that account for robot actions; specifically we articulate how people accomplish practices of following and overtaking robots, passing by and crossing paths with them. We then show that the picture of human-robot collaboration is drawn with distinct asymmetries of action and intelligibility, where humans contribute considerable work to get something that looks like 'collaboration' achieved. This raises fundamental questions for how we talk about concepts of collaboration in HRC from a CSCW perspective, and how such notions can and should be applied to activities which include robots.
+%N 7
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Stuart Reeves
+%A Hannah R. M. Pelikan
+%A Marina N. Cantarutti
+%D 2025
+%P Article CSCW459
+%K ethnomethodology, mobility, participation framework, public robots, social navigation
+
+%0 Journal Article
+%T Testing Waters, Sending Clues: Indirect Disclosures of Socially Stigmatized Experiences on Social Media
+%V 2
+%U https://doi.org/10.1145/3274288
+%R 10.1145/3274288
+%X Indirect disclosure strategies include hinting about an experience or a facet of one's identity or relaying information explicitly but through another person. These strategies lend themselves to sharing stigmatized or sensitive experiences such as a pregnancy loss, mental illness, or abuse. Drawing on interviews with women in the U.S. who use social media and experienced pregnancy loss, we investigated factors guiding indirect disclosure decisions on social media. Our findings include 1) a typology of indirect disclosure strategies based on content explicitness, original content creator, and content sharer, and 2) an examination of indirect disclosure decision factors related to the self, audience, platform affordances, and temporality. We identify how people intentionally adapt social media and indirect disclosures to meet psychological (e.g., keeping a personal record) and social (e.g., feeling out the audience) needs associated with loss. We discuss implications for design and research, including features that support disclosures through proxy, and relevance for algorithmic detection and intervention. CAUTION: This paper includes quotes about pregnancy loss.
+%N CSCW
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Nazanin Andalibi
+%A Margaret E. Morris
+%A Andrea Forte
+%D 2018
+%P Article 19
+%K disclosure decision-making framework, indirect disclosure, mental health, miscarriage, online identity, pregnancy loss, privacy, proxy disclosure, reproductive health, self-disclosure, social media, social network sites, social support, stigma, vague-booking, wellbeing
+
+%0 Journal Article
+%T "I Believe the Baby in the Picture is My Baby": User Experiences with Commercial Pregnancy Apps
+%V 8
+%U https://doi.org/10.1145/3676511
+%R 10.1145/3676511
+%X Commercial pregnancy apps are becoming popular in mobile health and integral to individuals' health management ecosystems. For that, they can complement medical advice and be conveniently used for ubiquitous tracking of pregnancy. Besides their functional and medical purpose, they may elicit subjective, personal, and intimate experiences that are equally relevant to users. Yet, these qualitative aspects of experiencing pregnancy apps remain under-researched. An inquiry into those qualitative aspects may help advance the design of pregnancy apps for improved user embodiment, engagement, and experience. Here, we qualitatively inquire about experiences with six popular pregnancy apps through 4,000+ online reviews. Our findings reveal that pregnancy apps are more than mere trackers and can impact pregnancy experiences, either positively or negatively, based on their design features. Further, reviews pointed to a neglect of family, friends, and relatives in the apps' design, which users found often problematic. To counter these shortcomings, we outline avenues for improving the design of pregnancy apps beyond usability and medical outcomes and call for enhancing their user experience through more sensitive, user-centered, and inclusive design.
+%N MHCI
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Ghada Alsebayel
+%A Giovanni Troiano
+%A Casper Harteveld
+%D 2024
+%P Article 266
+%K maternal apps, mhealth, mobile health, pregnancy apps, usability, user experience, ux
+
+%0 Journal Article
+%T Exploring Usability and Legal Practice: Insights From German Judicial Users of Digital Forensics
+%U https://doi.org/10.1145/3848133
+%R 10.1145/3848133
+%X Digital forensics has become an integral part of modern criminal proceedings, yet its effective integration remains challenging because of increasing data volumes, evolving technologies, and complex interactions between technical and legal stakeholders. Although prior work has focused primarily on digital forensic tools and methods, its broader procedural and organizational context has received limited attention. Building on emerging perspectives inspired by usability research and human-centered security, we conceptualize digital forensics as part of a socio-technical system within criminal proceedings. We consequently investigate this perspective through a survey of 101 practitioners from the judiciary of the German federal state of North Rhine-Westphalia, including public prosecutors, judges, and digital forensic experts. The results indicate a strong demand for improved integration of digital forensics into workflows, enhanced cross-domain communication, and a closer alignment of stakeholder expectations. They also uncover great potential for the improvement of digital forensics usability, e.g., through stronger interdisciplinary cooperation, easier and faster access to evidential data and results, or improvement of stakeholder training and education.
+%J Digital Threats
+%I Association for Computing Machinery
+%A Tobias Hoppmann
+%A Leona Lassak
+%A M. Angela Sasse
+%A Zinaida Benenson
+%D 2026
+%Z Just Accepted
+%K Digital Forensics, Survey, Usability, Criminal Proceedings
+
+%0 Journal Article
+%T “An Ad Posing as Medical Advice”: User Accounts of Dark UX in FemTech mHealth Apps
+%V 9
+%U https://doi.org/10.1145/3743736
+%R 10.1145/3743736
+%X FemTech is an emerging industry offering products, software, and services to support women’s health and well-being. Within FemTech, mobile health applications (mHealth apps) are popular for managing menstruation, fertility, pregnancy, and menopause. Yet, these apps expose users to deceptive and misleading practices, which can be characterized as Dark Patterns in user experience (or dark UX). Dark UX in commercial FemTech mHealth apps is underexplored, leaving a critical gap in understanding how deceptive patterns manifest in intimate health contexts, the harms they cause, and how to address them. We crowd-source and thematically analyze user accounts of dark UX through user reviews from sixteen systematically selected FemTech mHealth apps. User-reported accounts of dark UX in FemTech mHealth apps reveal several problematic design patterns, which emphasize risks for minors and the need for more transparent design of FemTech mHealth apps. Based on our results, we outline recommendations for enhancing ethical UX design and furthering regulatory action in FemTech.
+%N 5
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Ghada Alsebayel
+%A Giovanni M Troiano
+%A Johanna Gunawan
+%A Herman Saksono
+%A Casper Harteveld
+%D 2025
+%P Article MHCI003
+%K FemTech, mHealth, Mobile Applications, Women’s Health, Well-Being, Tracking and Monitoring, Dark Patterns, Dark UX, Privacy, Regulations, Mixed Methods, User Reviews
+
+%0 Journal Article
+%T You’re Hired! A Phenomenographic Study of Undergraduate Students’ Pathways to Job Attainment in Computing
+%V 24
+%U https://doi.org/10.1145/3636514
+%R 10.1145/3636514
+%X Although there is a great demand for graduates in computing fields, companies frequently struggle to find enough workers. They may also grapple with obtaining racial, ethnic, and gender diversity in representation. It has been suggested that the hiring process further contributes to these inequities. This study examined undergraduate computing students’ experiences with technical interviews and their pathways to job attainment, focusing on men and women who identify as Black or African American, Hispanic or Latinx, Asian, and mixed-race. We applied the community cultural wealth framework and employed the methodology of phenomenography to investigate the different assets that students leveraged to succeed in obtaining a position. Our investigation centered around the conceptions of sixteen computing students, all of whom completed at least one technical interview and received at least one job offer. We conducted semi-structured interviews to explore their interpretations of the hiring process, the resources they utilized, and their perceptions of inclusivity in the field. The findings illustrated that students’ support mechanisms included the following categories of description: intrinsic characteristics, capitalizing on experience, community, preparation, and organizational. They relied heavily on distinct forms of capital, particularly social and navigational, to attain a job in computing. Peers and clubs or groups were essential for students to learn about what to expect during the hiring process, to help them prepare, and to make connections with employers. They also helped the students cope with the discrimination they faced throughout their professional trajectories. By investigating the various experiences students have, we contribute to the understanding of how hiring practices may be viewed as well as possible ways to provide support. While students must study for technical interviews and refine their skills and pertinacity in the face of obstacles, industry and academia should consider their role in hiring and its impact. Transparency in what to expect and enhanced preparation opportunities could serve to make the process more equitable for all job candidates.
+%N 1
+%J ACM Trans. Comput. Educ.
+%I Association for Computing Machinery
+%A Stephanie Jill Lunn
+%A Ellen Zerbe
+%A Monique Ross
+%D 2024
+%P Article 7
+%K Computing education, hiring process in computing, computing profession, race, ethnicity, gender, equity, inclusivity, technical interview preparation
+
+%0 Journal Article
+%T Investigating Generalizability of Speech-based Suicidal Ideation Detection Using Mobile Phones
+%V 7
+%U https://doi.org/10.1145/3631452
+%R 10.1145/3631452
+%X Speech-based diaries from mobile phones can capture paralinguistic patterns that help detect mental illness symptoms such as suicidal ideation. However, previous studies have primarily evaluated machine learning models on a single dataset, making their performance unknown under distribution shifts. In this paper, we investigate the generalizability of speech-based suicidal ideation detection using mobile phones through cross-dataset experiments using four datasets with N=786 individuals experiencing major depressive disorder, auditory verbal hallucinations, persecutory thoughts, and students with suicidal thoughts. Our results show that machine and deep learning methods generalize poorly in many cases. Thus, we evaluate unsupervised domain adaptation (UDA) and semi-supervised domain adaptation (SSDA) to mitigate performance decreases owing to distribution shifts. While SSDA approaches showed superior performance, they are often ineffective, requiring large target datasets with limited labels for adversarial and contrastive training. Therefore, we propose sinusoidal similarity sub-sampling (S3), a method that selects optimal source subsets for the target domain by computing pair-wise scores using sinusoids. Compared to prior approaches, S3 does not use labeled target data or transform features. Fine-tuning using S3 improves the cross-dataset performance of deep models across the datasets, thus having implications in ubiquitous technology, mental health, and machine learning.
+%N 4
+%J Proc. ACM Interact. Mob. Wearable Ubiquitous Technol.
+%I Association for Computing Machinery
+%A Arvind Pillai
+%A Subigya Kumar Nepal
+%A Weichen Wang
+%A Matthew Nemesure
+%A Michael Heinz
+%A George Price
+%A Damien Lekkas
+%A Amanda C. Collins
+%A Tess Griffin
+%A Benjamin Buck
+%A Sarah Masud Preum
+%A Trevor Cohen
+%A Nicholas C. Jacobson
+%A Dror Ben-Zeev
+%A Andrew Campbell
+%D 2024
+%P Article 174
+%K cross-dataset, domain adaptation, domain generalization, mobile phones, smartphones, speech, suicidal ideation
+
+%0 Journal Article
+%T Players' Stories and Secrets in Animal Crossing: New Horizons-Exploring Design Factors for Positive Emotions and Social Interactions in a Multiplayer Online Game
+%V 5
+%U https://doi.org/10.1145/3474711
+%R 10.1145/3474711
+%X Animal Crossing is an online multiplayer game that supports social communication and collaboration. Its recent version, New Horizons, is immensely popular having sold over 32 million copies worldwide, with many players attracted to the opportunities it provides to remotely socialize during the COVID-19 pandemic. To understand players' increased positive emotions and social interactions, we surveyed 119 of them betweenMay and December 2020 and conducted remote interviews with 25 respondents. We identified the social dynamics among players and with non-player characters (NPCs), and analyzed how positive social interactions were facilitated under player-generated narratives and game-determined narratives. Based on our empirical analyses, we have extended our understanding of how to create positive, safe, and friendly interactions: (1)the design of mood-improving game worlds with flexible game tasks, (2) implementation of game-determined activities with social implications, (3) provision of player rewards to reinforce their social interactions, and (4)creation of opportunities to integrate NPCs' game-determined narratives into player-generated narratives.
+%N CHI PLAY
+%J Proc. ACM Hum.-Comput. Interact.
+%I Association for Computing Machinery
+%A Xin Tong
+%A Diane Gromala
+%A Carman Neustaedter
+%A F. David Fracchia
+%A Yisen Dai
+%A Zhicong Lu
+%D 2021
+%P Article 284
+%K animal crossing, covid-19, emotional well-being, multiplayer online games, social interactions, socialdynamics
+
+%0 Journal Article
+%T ICT-Based Fall Prevention System for Older Adults: Qualitative Results from a Long-Term Field Study
+%V 23
+%@ 1073-0516
+%U https://doi.org/10.1145/2967102
+%R 10.1145/2967102
+%X Falls and their consequences are arguably most important events for transition from independent living to institutional care for older adults. Information and communication technology (ICT)-based support of fall prevention and fall risk assessment under the control of the user has a tremendous potential to, over time, prevent falls and reduce associated harm and costs. Our research uses participative design and a persuasive health approach to allow for seamless integration of an ICT-based fall prevention system into older adults’ everyday life. Based on a 6-month field study with 12 participants, we present qualitative results regarding the system use and provide insights into attitudes and practices of older adults concerning fall prevention and ICT-supported self-management of health. Our study demonstrates how it can lead to positive aspects of embodiment and health literacy through continuous monitoring of personal results, improved technical confidence, and quality of life. Implications are provided for designing similar systems.
+%N 5
+%J ACM Trans. Comput.-Hum. Interact.
+%I Association for Computing Machinery
+%A Corinna Ogonowski
+%A Konstantin Aal
+%A Daryoush Vaziri
+%A Thomas Von Rekowski
+%A Dave Randall
+%A Dirk Schreiber
+%A Rainer Wieching
+%A Volker Wulf
+%D 2016
+%P Article 29
+%K Exergame, Living Lab, fall prevention, fall risk, long-term study, older adults, qualitative research
+
